@@ -1,0 +1,2811 @@
+{
+  "title": "The Book of Answers",
+  "attribution": "Answers transcribed from Carol Bolt's 'The Book of Answers' (Hyperion, 1999), merged from community transcriptions; see README for sources.",
+  "sources": [
+    "https://github.com/kztera/the_book_of_answers_flutter/blob/main/assets/data/answers_en.txt",
+    "https://github.com/yujie-tao/the-book-of-answers/blob/master/answers.txt",
+    "https://github.com/dengbuqi/bookofanswers/blob/main/js/answersList.js"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "answer": "Take more time to decide"
+    },
+    {
+      "page": 2,
+      "answer": "If it's done well; If not, don't do it at all"
+    },
+    {
+      "page": 3,
+      "answer": "Aim higher"
+    },
+    {
+      "page": 4,
+      "answer": "You'll need to take the initiative"
+    },
+    {
+      "page": 5,
+      "answer": "Look for what may be hidden"
+    },
+    {
+      "page": 6,
+      "answer": "Accept a change to your routine"
+    },
+    {
+      "page": 7,
+      "answer": "Enjoy a new setting"
+    },
+    {
+      "page": 8,
+      "answer": "Limit the options"
+    },
+    {
+      "page": 9,
+      "answer": "You know better now than ever before"
+    },
+    {
+      "page": 10,
+      "answer": "You need more information"
+    },
+    {
+      "page": 11,
+      "answer": "Would it be a pleasure?"
+    },
+    {
+      "page": 12,
+      "answer": "It is worth the trouble"
+    },
+    {
+      "page": 13,
+      "answer": "Follow through with your good intentions"
+    },
+    {
+      "page": 14,
+      "answer": "Don't bet on it"
+    },
+    {
+      "page": 15,
+      "answer": "Adopt an adventurous attitude"
+    },
+    {
+      "page": 16,
+      "answer": "Reconsider another possibility"
+    },
+    {
+      "page": 17,
+      "answer": "Be patient"
+    },
+    {
+      "page": 18,
+      "answer": "Take charge"
+    },
+    {
+      "page": 19,
+      "answer": "Better things are seeking you out"
+    },
+    {
+      "page": 20,
+      "answer": "Watch and see what happens"
+    },
+    {
+      "page": 21,
+      "answer": "It will be a pleasure"
+    },
+    {
+      "page": 22,
+      "answer": "Follow someone else's lead"
+    },
+    {
+      "page": 23,
+      "answer": "Build something bigger"
+    },
+    {
+      "page": 24,
+      "answer": "Reconsider your approach"
+    },
+    {
+      "page": 25,
+      "answer": "Reprioritize what is important"
+    },
+    {
+      "page": 26,
+      "answer": "Enjoy the experience"
+    },
+    {
+      "page": 27,
+      "answer": "Don't be concerned"
+    },
+    {
+      "page": 28,
+      "answer": "You may be hanging on to an outdated ideal"
+    },
+    {
+      "page": 29,
+      "answer": "The situation is unclear"
+    },
+    {
+      "page": 30,
+      "answer": "Speak up about it"
+    },
+    {
+      "page": 31,
+      "answer": "There is good reason to be optimistic"
+    },
+    {
+      "page": 32,
+      "answer": "Don't be distracted"
+    },
+    {
+      "page": 33,
+      "answer": "Respect the rules"
+    },
+    {
+      "page": 34,
+      "answer": "It'll cost you"
+    },
+    {
+      "page": 35,
+      "answer": "You are sure to have support"
+    },
+    {
+      "page": 36,
+      "answer": "It could mean that you may have to do something that you've never done"
+    },
+    {
+      "page": 37,
+      "answer": "You'll have the strength you'll need"
+    },
+    {
+      "page": 38,
+      "answer": "You are favored"
+    },
+    {
+      "page": 39,
+      "answer": "Choose whatever will help you to grow"
+    },
+    {
+      "page": 40,
+      "answer": "There will be obstacles to overcome"
+    },
+    {
+      "page": 41,
+      "answer": "It may be challenging, but you will find value in it"
+    },
+    {
+      "page": 42,
+      "answer": "Prepare for the unexpected"
+    },
+    {
+      "page": 43,
+      "answer": "Save your energy"
+    },
+    {
+      "page": 44,
+      "answer": "Listen carefully then you will know"
+    },
+    {
+      "page": 45,
+      "answer": "Don't let it be ruined by reason"
+    },
+    {
+      "page": 46,
+      "answer": "Don't ask for any more at this time"
+    },
+    {
+      "page": 47,
+      "answer": "Give it all you've got"
+    },
+    {
+      "page": 48,
+      "answer": "What do you want?"
+    },
+    {
+      "page": 49,
+      "answer": "Provided you say \"thank you"
+    },
+    {
+      "page": 50,
+      "answer": "Remove your own obstacles"
+    },
+    {
+      "page": 51,
+      "answer": "Startling events may occur as a result"
+    },
+    {
+      "page": 52,
+      "answer": "It isn't personal"
+    },
+    {
+      "page": 53,
+      "answer": "Decide where you want to be and head in that direction"
+    },
+    {
+      "page": 54,
+      "answer": "Do your best"
+    },
+    {
+      "page": 55,
+      "answer": "It's up to you"
+    },
+    {
+      "page": 56,
+      "answer": "Now you can"
+    },
+    {
+      "page": 57,
+      "answer": "Be delightfully sure of it"
+    },
+    {
+      "page": 58,
+      "answer": "You may have to drop other things"
+    },
+    {
+      "page": 59,
+      "answer": "Don't let money decide it"
+    },
+    {
+      "page": 60,
+      "answer": "It could be a matter of pride"
+    },
+    {
+      "page": 61,
+      "answer": "Trust your original thought"
+    },
+    {
+      "page": 62,
+      "answer": "Not if you're alone"
+    },
+    {
+      "page": 63,
+      "answer": "Count to ten then ask again"
+    },
+    {
+      "page": 64,
+      "answer": "Definitely"
+    },
+    {
+      "page": 65,
+      "answer": "The circumstances will change very quickly"
+    },
+    {
+      "page": 66,
+      "answer": "You'll regret it"
+    },
+    {
+      "page": 67,
+      "answer": "Don't give up your right to wait"
+    },
+    {
+      "page": 68,
+      "answer": "Mishaps are highly probable"
+    },
+    {
+      "page": 69,
+      "answer": "Don't be too practical"
+    },
+    {
+      "page": 70,
+      "answer": "Yes"
+    },
+    {
+      "page": 71,
+      "answer": "Be persistent"
+    },
+    {
+      "page": 72,
+      "answer": "Wait for a better offer"
+    },
+    {
+      "page": 73,
+      "answer": "Laugh about it"
+    },
+    {
+      "page": 74,
+      "answer": "Don't waste your time"
+    },
+    {
+      "page": 75,
+      "answer": "Expect to settle"
+    },
+    {
+      "page": 76,
+      "answer": "Perhaps, when you're older"
+    },
+    {
+      "page": 77,
+      "answer": "Are you ready?"
+    },
+    {
+      "page": 78,
+      "answer": "Know what's important to you"
+    },
+    {
+      "page": 79,
+      "answer": "Doubt it"
+    },
+    {
+      "page": 80,
+      "answer": "Realize that too many choices is as difficult as too few"
+    },
+    {
+      "page": 81,
+      "answer": "Take a chance"
+    },
+    {
+      "page": 82,
+      "answer": "Focus on your home life"
+    },
+    {
+      "page": 83,
+      "answer": "Get more sleep"
+    },
+    {
+      "page": 84,
+      "answer": "Shouldn't you be outside playing?"
+    },
+    {
+      "page": 85,
+      "answer": "It is uncertain"
+    },
+    {
+      "page": 86,
+      "answer": "A year from now it won't matter"
+    },
+    {
+      "page": 87,
+      "answer": "Don't doubt it"
+    },
+    {
+      "page": 88,
+      "answer": "Move on"
+    },
+    {
+      "page": 89,
+      "answer": "Press for closure"
+    },
+    {
+      "page": 90,
+      "answer": "Yes, but don't force it"
+    },
+    {
+      "page": 91,
+      "answer": "Nothing will compare"
+    },
+    {
+      "page": 92,
+      "answer": "That's out of your control"
+    },
+    {
+      "page": 93,
+      "answer": "It is not significant"
+    },
+    {
+      "page": 94,
+      "answer": "You'll have to compromise"
+    },
+    {
+      "page": 95,
+      "answer": "Tell someone what it means to you"
+    },
+    {
+      "page": 96,
+      "answer": "Choose what will make you happy"
+    },
+    {
+      "page": 97,
+      "answer": "Let your emotions guide you"
+    },
+    {
+      "page": 98,
+      "answer": "Don't be too cautious"
+    },
+    {
+      "page": 99,
+      "answer": "You are too close to see"
+    },
+    {
+      "page": 100,
+      "answer": "Trust your intuition"
+    },
+    {
+      "page": 101,
+      "answer": "Upgrade in any way you can"
+    },
+    {
+      "page": 102,
+      "answer": "It may be ambitious, but you will find value in it"
+    },
+    {
+      "page": 103,
+      "answer": "You can do this on your own"
+    },
+    {
+      "page": 104,
+      "answer": "Listen more carefully; Then you will know"
+    },
+    {
+      "page": 105,
+      "answer": "Your actions will improve things"
+    },
+    {
+      "page": 106,
+      "answer": "You'll get what you settle for"
+    },
+    {
+      "page": 107,
+      "answer": "It will sustain you"
+    },
+    {
+      "page": 108,
+      "answer": "It won't matter when you do, but that you do"
+    },
+    {
+      "page": 109,
+      "answer": "It could cost you"
+    },
+    {
+      "page": 110,
+      "answer": "There is no guarantee"
+    },
+    {
+      "page": 111,
+      "answer": "Is it important to you?"
+    },
+    {
+      "page": 112,
+      "answer": "It may not be logical"
+    },
+    {
+      "page": 113,
+      "answer": "If you do as you're told"
+    },
+    {
+      "page": 114,
+      "answer": "Allow yourself to rest first"
+    },
+    {
+      "page": 115,
+      "answer": "Watch your step as you go"
+    },
+    {
+      "page": 116,
+      "answer": "Don't overdo it"
+    },
+    {
+      "page": 117,
+      "answer": "Upgrade any way you can"
+    },
+    {
+      "page": 118,
+      "answer": "Arrive early"
+    },
+    {
+      "page": 119,
+      "answer": "You don't really care"
+    },
+    {
+      "page": 120,
+      "answer": "Take the lead"
+    },
+    {
+      "page": 121,
+      "answer": "It's gonna be great"
+    },
+    {
+      "page": 122,
+      "answer": "A strong commitment will achieve good results"
+    },
+    {
+      "page": 123,
+      "answer": "It will create a stir"
+    },
+    {
+      "page": 124,
+      "answer": "Act as thought it is already real"
+    },
+    {
+      "page": 125,
+      "answer": "This is a good time to make a new plan"
+    },
+    {
+      "page": 126,
+      "answer": "Pay attention to the details"
+    },
+    {
+      "page": 127,
+      "answer": "Ask your father"
+    },
+    {
+      "page": 128,
+      "answer": "Choose your words carefully"
+    },
+    {
+      "page": 129,
+      "answer": "If you don't resist"
+    },
+    {
+      "page": 130,
+      "answer": "Do it early"
+    },
+    {
+      "page": 131,
+      "answer": "Seek out more options"
+    },
+    {
+      "page": 132,
+      "answer": "You'll need to consider other ways"
+    },
+    {
+      "page": 133,
+      "answer": "Only do it once"
+    },
+    {
+      "page": 134,
+      "answer": "It will affect how others see you"
+    },
+    {
+      "page": 135,
+      "answer": "You will need to accommodate"
+    },
+    {
+      "page": 136,
+      "answer": "Be on time"
+    },
+    {
+      "page": 137,
+      "answer": "It will be an opportunity"
+    },
+    {
+      "page": 138,
+      "answer": "Make no assumptions"
+    },
+    {
+      "page": 139,
+      "answer": "You'll get the final word"
+    },
+    {
+      "page": 140,
+      "answer": "Respect the fundamentals"
+    },
+    {
+      "page": 141,
+      "answer": "Seek out the path of least resistance"
+    },
+    {
+      "page": 142,
+      "answer": "Ask for help"
+    },
+    {
+      "page": 143,
+      "answer": "The circumstances could change very quickly"
+    },
+    {
+      "page": 144,
+      "answer": "Why is it important to you?"
+    },
+    {
+      "page": 145,
+      "answer": "Don't wait"
+    },
+    {
+      "page": 146,
+      "answer": "It will work itself out"
+    },
+    {
+      "page": 147,
+      "answer": "Focus your attention"
+    },
+    {
+      "page": 148,
+      "answer": "It seems assured"
+    },
+    {
+      "page": 149,
+      "answer": "That would be a waste of money"
+    },
+    {
+      "page": 150,
+      "answer": "You'll overcome any obstacles"
+    },
+    {
+      "page": 151,
+      "answer": "A substantial effort will be required"
+    },
+    {
+      "page": 152,
+      "answer": "Put your feelings in the right place"
+    },
+    {
+      "page": 153,
+      "answer": "Don't forget to have fun"
+    },
+    {
+      "page": 154,
+      "answer": "Uncover more details"
+    },
+    {
+      "page": 155,
+      "answer": "It's a good time to make plans"
+    },
+    {
+      "page": 156,
+      "answer": "It is sensible"
+    },
+    {
+      "page": 157,
+      "answer": "Absolutely not"
+    },
+    {
+      "page": 158,
+      "answer": "Know no limitations"
+    },
+    {
+      "page": 159,
+      "answer": "Let it go"
+    },
+    {
+      "page": 160,
+      "answer": "Leave behind old solutions"
+    },
+    {
+      "page": 161,
+      "answer": "Consider it an opportunity"
+    },
+    {
+      "page": 162,
+      "answer": "Be deliberate"
+    },
+    {
+      "page": 163,
+      "answer": "The answer is in your backyard"
+    },
+    {
+      "page": 164,
+      "answer": "Don't be pressured into acting too quickly"
+    },
+    {
+      "page": 165,
+      "answer": "Follow the directions"
+    },
+    {
+      "page": 166,
+      "answer": "Find out the facts"
+    },
+    {
+      "page": 167,
+      "answer": "How things turn out will depend on you"
+    },
+    {
+      "page": 168,
+      "answer": "The best solution may be the obvious one"
+    },
+    {
+      "page": 169,
+      "answer": "Make a list of why not"
+    },
+    {
+      "page": 170,
+      "answer": "If it's too difficult, maybe it's not yours"
+    },
+    {
+      "page": 171,
+      "answer": "You will not be disappointed"
+    },
+    {
+      "page": 172,
+      "answer": "Don't hesitate"
+    },
+    {
+      "page": 173,
+      "answer": "It will bring good luck"
+    },
+    {
+      "page": 174,
+      "answer": "Get it in writing"
+    },
+    {
+      "page": 175,
+      "answer": "Realize that too many choices can be as difficult as too few"
+    },
+    {
+      "page": 176,
+      "answer": "The best solution may not be the obvious one"
+    },
+    {
+      "page": 177,
+      "answer": "Too much attention is on the details"
+    },
+    {
+      "page": 178,
+      "answer": "Shift your focus"
+    },
+    {
+      "page": 179,
+      "answer": "Gentle persistence will pay off"
+    },
+    {
+      "page": 180,
+      "answer": "Get a clearer view"
+    },
+    {
+      "page": 181,
+      "answer": "You must"
+    },
+    {
+      "page": 182,
+      "answer": "Bet on it"
+    },
+    {
+      "page": 183,
+      "answer": "There is a small price to pay"
+    },
+    {
+      "page": 184,
+      "answer": "Do your best to set the standard"
+    },
+    {
+      "page": 185,
+      "answer": "Setting priorities will be a necessary part of the process"
+    },
+    {
+      "page": 186,
+      "answer": "There may be a struggle"
+    },
+    {
+      "page": 187,
+      "answer": "You'll have to make it up as you go"
+    },
+    {
+      "page": 188,
+      "answer": "Keep it light"
+    },
+    {
+      "page": 189,
+      "answer": "Collaboration will be the key"
+    },
+    {
+      "page": 190,
+      "answer": "Find more time"
+    },
+    {
+      "page": 191,
+      "answer": "It could be extraordinary"
+    },
+    {
+      "page": 192,
+      "answer": "Act as though it is already real"
+    },
+    {
+      "page": 193,
+      "answer": "Favor the good things"
+    },
+    {
+      "page": 194,
+      "answer": "Take your time"
+    },
+    {
+      "page": 195,
+      "answer": "Follow through on your obligations"
+    },
+    {
+      "page": 196,
+      "answer": "Of course"
+    },
+    {
+      "page": 197,
+      "answer": "Don't ignore the obvious"
+    },
+    {
+      "page": 198,
+      "answer": "There is a substantial link to another situation"
+    },
+    {
+      "page": 199,
+      "answer": "Maybe"
+    },
+    {
+      "page": 200,
+      "answer": "To ensure the best decision, be calm"
+    },
+    {
+      "page": 201,
+      "answer": "Your heart isn't in it"
+    },
+    {
+      "page": 202,
+      "answer": "Don't resist"
+    },
+    {
+      "page": 203,
+      "answer": "No matter what"
+    },
+    {
+      "page": 204,
+      "answer": "You'll need more information"
+    },
+    {
+      "page": 205,
+      "answer": "Ask your mother"
+    },
+    {
+      "page": 206,
+      "answer": "Assistance would make your progress a success"
+    },
+    {
+      "page": 207,
+      "answer": "Make a contribution"
+    },
+    {
+      "page": 208,
+      "answer": "Try a more unlikely solution"
+    },
+    {
+      "page": 209,
+      "answer": "It is certain"
+    },
+    {
+      "page": 210,
+      "answer": "Don't get caught up in your emotions"
+    },
+    {
+      "page": 211,
+      "answer": "You have so much to offer"
+    },
+    {
+      "page": 212,
+      "answer": "Avoid the first solution"
+    },
+    {
+      "page": 213,
+      "answer": "It cannot fail"
+    },
+    {
+      "page": 214,
+      "answer": "Remain objective"
+    },
+    {
+      "page": 215,
+      "answer": "You deserve the best"
+    },
+    {
+      "page": 216,
+      "answer": "Unquestionably"
+    },
+    {
+      "page": 217,
+      "answer": "It's not worth a struggle"
+    },
+    {
+      "page": 218,
+      "answer": "Figure out a way"
+    },
+    {
+      "page": 219,
+      "answer": "Negotiate a better deal"
+    },
+    {
+      "page": 220,
+      "answer": "Use your imagination"
+    },
+    {
+      "page": 221,
+      "answer": "Don't take a chance"
+    },
+    {
+      "page": 222,
+      "answer": "Reveal your thoughts to a trusted confidante"
+    },
+    {
+      "page": 223,
+      "answer": "Your actions will improve thin"
+    },
+    {
+      "page": 224,
+      "answer": "It would be better to focus on your work"
+    },
+    {
+      "page": 225,
+      "answer": "It will remain unpredictable"
+    },
+    {
+      "page": 226,
+      "answer": "Pursue more variety"
+    },
+    {
+      "page": 227,
+      "answer": "You'll have the enthusiasm you'll need"
+    },
+    {
+      "page": 228,
+      "answer": "Make a list of why"
+    },
+    {
+      "page": 229,
+      "answer": "Approach cautiously"
+    },
+    {
+      "page": 230,
+      "answer": "The chance will not come again soon"
+    },
+    {
+      "page": 231,
+      "answer": "It is significant"
+    },
+    {
+      "page": 232,
+      "answer": "Choose what makes you happy"
+    },
+    {
+      "page": 233,
+      "answer": "There is more to know"
+    },
+    {
+      "page": 234,
+      "answer": "Proceed at a more relaxed pace"
+    },
+    {
+      "page": 235,
+      "answer": "Choose your words thoughtfully"
+    },
+    {
+      "page": 236,
+      "answer": "Identify what matters about it"
+    },
+    {
+      "page": 237,
+      "answer": "It may already be a done deal"
+    },
+    {
+      "page": 238,
+      "answer": "Whatever you do, the results will be lasting"
+    },
+    {
+      "page": 239,
+      "answer": "Be a good role model"
+    },
+    {
+      "page": 240,
+      "answer": "Keep an open mind"
+    },
+    {
+      "page": 241,
+      "answer": "You could be disappointed"
+    },
+    {
+      "page": 242,
+      "answer": "You will find out everything you'll need to know"
+    },
+    {
+      "page": 243,
+      "answer": "Others will depend on your choices"
+    },
+    {
+      "page": 244,
+      "answer": "Explore it with playful curiosity"
+    },
+    {
+      "page": 245,
+      "answer": "Take it in stride"
+    },
+    {
+      "page": 246,
+      "answer": "It is something you won't forget"
+    },
+    {
+      "page": 247,
+      "answer": "It may be difficult but you will find value in it"
+    },
+    {
+      "page": 248,
+      "answer": "Don't let the moment pass"
+    },
+    {
+      "page": 249,
+      "answer": "It would be inadvisable"
+    },
+    {
+      "page": 250,
+      "answer": "Be content to leave well enough alone"
+    },
+    {
+      "page": 251,
+      "answer": "Don't be too critical"
+    },
+    {
+      "page": 252,
+      "answer": "Realize that too many choices is as too few"
+    },
+    {
+      "page": 253,
+      "answer": "Never"
+    },
+    {
+      "page": 254,
+      "answer": "You will have everything necessary for your success"
+    },
+    {
+      "page": 255,
+      "answer": "You may have opposition"
+    },
+    {
+      "page": 256,
+      "answer": "It is sure to make things interesting"
+    },
+    {
+      "page": 257,
+      "answer": "It's time for you to go"
+    },
+    {
+      "page": 258,
+      "answer": "Others may not approve"
+    },
+    {
+      "page": 259,
+      "answer": "The answer may come to you in another language"
+    },
+    {
+      "page": 260,
+      "answer": "The outcome will be positive"
+    },
+    {
+      "page": 261,
+      "answer": "Know when it's time to go"
+    },
+    {
+      "page": 262,
+      "answer": "Sleep on it"
+    },
+    {
+      "page": 263,
+      "answer": "Unfavorable at this time"
+    },
+    {
+      "page": 264,
+      "answer": "Good things are seeking you out"
+    },
+    {
+      "page": 265,
+      "answer": "You must act now"
+    },
+    {
+      "page": 266,
+      "answer": "Be your own best advocate"
+    },
+    {
+      "page": 267,
+      "answer": "Deal with it later"
+    },
+    {
+      "page": 268,
+      "answer": "Pitch in whatever you can"
+    },
+    {
+      "page": 269,
+      "answer": "Follow the advice of experts"
+    },
+    {
+      "page": 270,
+      "answer": "Divert your attention"
+    },
+    {
+      "page": 271,
+      "answer": "Finish something else first"
+    },
+    {
+      "page": 272,
+      "answer": "Keep it to yourself"
+    },
+    {
+      "page": 273,
+      "answer": "Don't be ridiculous"
+    },
+    {
+      "page": 274,
+      "answer": "Don't leave room for regret"
+    },
+    {
+      "page": 275,
+      "answer": "You'll be happy you did"
+    },
+    {
+      "page": 276,
+      "answer": "It'll change your luck"
+    },
+    {
+      "page": 277,
+      "answer": "Don't get caught up in the details"
+    },
+    {
+      "page": 278,
+      "answer": "Be happy for another"
+    },
+    {
+      "page": 279,
+      "answer": "Initiate an adventure"
+    },
+    {
+      "page": 280,
+      "answer": "Be more generous"
+    },
+    {
+      "page": 281,
+      "answer": "Remain flexible"
+    },
+    {
+      "page": 282,
+      "answer": "Be tactful"
+    },
+    {
+      "page": 283,
+      "answer": "Investigate and then enjoy it"
+    },
+    {
+      "page": 284,
+      "answer": "Don't be too demanding"
+    },
+    {
+      "page": 285,
+      "answer": "Be resourceful"
+    },
+    {
+      "page": 286,
+      "answer": "Show your appreciation"
+    },
+    {
+      "page": 287,
+      "answer": "You may regret it"
+    },
+    {
+      "page": 288,
+      "answer": "Count to 10; Ask again"
+    },
+    {
+      "page": 289,
+      "answer": "It is not something to be taken lightly"
+    },
+    {
+      "page": 290,
+      "answer": "Better to wait"
+    },
+    {
+      "page": 291,
+      "answer": "Settle it soon"
+    },
+    {
+      "page": 292,
+      "answer": "Take a closer look"
+    },
+    {
+      "page": 293,
+      "answer": "Conserve your resources"
+    },
+    {
+      "page": 294,
+      "answer": "Be a good sport"
+    },
+    {
+      "page": 295,
+      "answer": "If it's not done well, don't do it at all"
+    },
+    {
+      "page": 296,
+      "answer": "Wait"
+    },
+    {
+      "page": 297,
+      "answer": "Be practical"
+    },
+    {
+      "page": 298,
+      "answer": "Others will respect your choices"
+    },
+    {
+      "page": 299,
+      "answer": "Create more space for it"
+    },
+    {
+      "page": 300,
+      "answer": "You could find yourself unable to compromise"
+    },
+    {
+      "page": 301,
+      "answer": "Cast your net wider"
+    },
+    {
+      "page": 302,
+      "answer": "Be kind"
+    },
+    {
+      "page": 303,
+      "answer": "Related issues may surface"
+    },
+    {
+      "page": 304,
+      "answer": "Don't miss an opportunity"
+    },
+    {
+      "page": 305,
+      "answer": "Let your heart lead the way"
+    },
+    {
+      "page": 306,
+      "answer": "It will remain unpredictable"
+    },
+    {
+      "page": 307,
+      "answer": "Let your heart lead the way"
+    },
+    {
+      "page": 308,
+      "answer": "Listen more carefully; Then you will know"
+    },
+    {
+      "page": 309,
+      "answer": "Don't waste your time"
+    },
+    {
+      "page": 310,
+      "answer": "Don't be too critical"
+    },
+    {
+      "page": 311,
+      "answer": "Enjoy the experience"
+    },
+    {
+      "page": 312,
+      "answer": "You may regret it"
+    },
+    {
+      "page": 313,
+      "answer": "Now you can"
+    },
+    {
+      "page": 314,
+      "answer": "Move on"
+    },
+    {
+      "page": 315,
+      "answer": "Consider it an opportunity"
+    },
+    {
+      "page": 316,
+      "answer": "Respect the fundamentals"
+    },
+    {
+      "page": 317,
+      "answer": "Unfavorable at this time"
+    },
+    {
+      "page": 318,
+      "answer": "Why is it important to you?"
+    },
+    {
+      "page": 319,
+      "answer": "Don't overdo it"
+    },
+    {
+      "page": 320,
+      "answer": "It will bring good luck"
+    },
+    {
+      "page": 321,
+      "answer": "What do you want?"
+    },
+    {
+      "page": 322,
+      "answer": "The answer is in your backyard"
+    },
+    {
+      "page": 323,
+      "answer": "Perhaps, when you're older"
+    },
+    {
+      "page": 324,
+      "answer": "It will be a pleasure"
+    },
+    {
+      "page": 325,
+      "answer": "Leave behind old solutions"
+    },
+    {
+      "page": 326,
+      "answer": "There will be obstacles to overcome"
+    },
+    {
+      "page": 327,
+      "answer": "It would be inadvisable"
+    },
+    {
+      "page": 328,
+      "answer": "Put your feelings in the right place"
+    },
+    {
+      "page": 329,
+      "answer": "Choose whatever will help you to grow"
+    },
+    {
+      "page": 330,
+      "answer": "Aim higher"
+    },
+    {
+      "page": 331,
+      "answer": "Startling events may occur as a result"
+    },
+    {
+      "page": 332,
+      "answer": "Follow someone else's lead"
+    },
+    {
+      "page": 333,
+      "answer": "Arrive early"
+    },
+    {
+      "page": 334,
+      "answer": "Deal with it later"
+    },
+    {
+      "page": 335,
+      "answer": "Only do it once"
+    },
+    {
+      "page": 336,
+      "answer": "Don't be pressured into acting too quickly"
+    },
+    {
+      "page": 337,
+      "answer": "Follow the advice of experts"
+    },
+    {
+      "page": 338,
+      "answer": "Mishaps are highly probable"
+    },
+    {
+      "page": 339,
+      "answer": "Be a good sport"
+    },
+    {
+      "page": 340,
+      "answer": "Count to ten then ask again"
+    },
+    {
+      "page": 341,
+      "answer": "Remove your own obstacles"
+    },
+    {
+      "page": 342,
+      "answer": "If you do as you're told"
+    },
+    {
+      "page": 343,
+      "answer": "There may be a struggle"
+    },
+    {
+      "page": 344,
+      "answer": "It will work itself out"
+    },
+    {
+      "page": 345,
+      "answer": "It won't matter when you do, but that you do"
+    },
+    {
+      "page": 346,
+      "answer": "Realize that too many choices is as too few"
+    },
+    {
+      "page": 347,
+      "answer": "A strong commitment will achieve good results"
+    },
+    {
+      "page": 348,
+      "answer": "Let it go"
+    },
+    {
+      "page": 349,
+      "answer": "Explore it with playful curiosity"
+    },
+    {
+      "page": 350,
+      "answer": "Save your energy"
+    },
+    {
+      "page": 351,
+      "answer": "Are you ready?"
+    },
+    {
+      "page": 352,
+      "answer": "Don't leave room for regret"
+    },
+    {
+      "page": 353,
+      "answer": "Figure out a way"
+    },
+    {
+      "page": 354,
+      "answer": "You'll need more information"
+    },
+    {
+      "page": 355,
+      "answer": "It may not be logical"
+    },
+    {
+      "page": 356,
+      "answer": "Ask your mother"
+    },
+    {
+      "page": 357,
+      "answer": "It would be better to focus on your work"
+    },
+    {
+      "page": 358,
+      "answer": "That's out of your control"
+    },
+    {
+      "page": 359,
+      "answer": "You'll have the strength you'll need"
+    },
+    {
+      "page": 360,
+      "answer": "It is certain"
+    },
+    {
+      "page": 361,
+      "answer": "Good things are seeking you out"
+    },
+    {
+      "page": 362,
+      "answer": "Get it in writing"
+    },
+    {
+      "page": 363,
+      "answer": "There is no guarantee"
+    },
+    {
+      "page": 364,
+      "answer": "Choose your words thoughtfully"
+    },
+    {
+      "page": 365,
+      "answer": "It cannot fail"
+    },
+    {
+      "page": 366,
+      "answer": "Absolutely not"
+    },
+    {
+      "page": 367,
+      "answer": "It's time for you to go"
+    },
+    {
+      "page": 368,
+      "answer": "Don't let it be ruined by reason"
+    },
+    {
+      "page": 369,
+      "answer": "Finish something else first"
+    },
+    {
+      "page": 370,
+      "answer": "You'll have to make it up as you go"
+    },
+    {
+      "page": 371,
+      "answer": "Speak up about it"
+    },
+    {
+      "page": 372,
+      "answer": "It could mean that you may have to do something that you've never done"
+    },
+    {
+      "page": 373,
+      "answer": "Reveal your thoughts to a trusted confidante"
+    },
+    {
+      "page": 374,
+      "answer": "Focus your attention"
+    },
+    {
+      "page": 375,
+      "answer": "Take a chance"
+    },
+    {
+      "page": 376,
+      "answer": "Take your time"
+    },
+    {
+      "page": 377,
+      "answer": "You are too close to see"
+    },
+    {
+      "page": 378,
+      "answer": "Pay attention to the details"
+    },
+    {
+      "page": 379,
+      "answer": "You deserve the best"
+    },
+    {
+      "page": 380,
+      "answer": "Be patient"
+    },
+    {
+      "page": 381,
+      "answer": "Give it all you've got"
+    },
+    {
+      "page": 382,
+      "answer": "You have so much to offer"
+    },
+    {
+      "page": 383,
+      "answer": "You must"
+    },
+    {
+      "page": 384,
+      "answer": "It's gonna be great"
+    },
+    {
+      "page": 385,
+      "answer": "Take the lead"
+    },
+    {
+      "page": 386,
+      "answer": "Do your best to set the standard"
+    },
+    {
+      "page": 387,
+      "answer": "Ask for help"
+    },
+    {
+      "page": 388,
+      "answer": "You'll have the enthusiasm you'll need"
+    },
+    {
+      "page": 389,
+      "answer": "Unquestionably"
+    },
+    {
+      "page": 390,
+      "answer": "Don't be ridiculous"
+    },
+    {
+      "page": 391,
+      "answer": "Don't bet on it"
+    },
+    {
+      "page": 392,
+      "answer": "Pitch in whatever you can"
+    },
+    {
+      "page": 393,
+      "answer": "You will find out everything you'll need to know"
+    },
+    {
+      "page": 394,
+      "answer": "Wait"
+    },
+    {
+      "page": 395,
+      "answer": "Make no assumptions"
+    },
+    {
+      "page": 396,
+      "answer": "It is significant"
+    },
+    {
+      "page": 397,
+      "answer": "It may be difficult but you will find value in it"
+    },
+    {
+      "page": 398,
+      "answer": "Be your own best advocate"
+    },
+    {
+      "page": 399,
+      "answer": "Would it be a pleasure?"
+    },
+    {
+      "page": 400,
+      "answer": "Conserve your resources"
+    },
+    {
+      "page": 401,
+      "answer": "Proceed at a more relaxed pace"
+    },
+    {
+      "page": 402,
+      "answer": "Take it in stride"
+    },
+    {
+      "page": 403,
+      "answer": "That would be a waste of money"
+    },
+    {
+      "page": 404,
+      "answer": "Pursue more variety"
+    },
+    {
+      "page": 405,
+      "answer": "Others may not approve"
+    },
+    {
+      "page": 406,
+      "answer": "Cast your net wider"
+    },
+    {
+      "page": 407,
+      "answer": "Keep it to yourself"
+    },
+    {
+      "page": 408,
+      "answer": "Follow the directions"
+    },
+    {
+      "page": 409,
+      "answer": "The answer may come to you in another language"
+    },
+    {
+      "page": 410,
+      "answer": "Show your appreciation"
+    },
+    {
+      "page": 411,
+      "answer": "Setting priorities will be a necessary part of the process"
+    },
+    {
+      "page": 412,
+      "answer": "Reconsider your approach"
+    },
+    {
+      "page": 413,
+      "answer": "Trust your intuition"
+    },
+    {
+      "page": 414,
+      "answer": "Maybe"
+    },
+    {
+      "page": 415,
+      "answer": "Act as thought it is already real"
+    },
+    {
+      "page": 416,
+      "answer": "It's a good time to make plans"
+    },
+    {
+      "page": 417,
+      "answer": "Be content to leave well enough alone"
+    },
+    {
+      "page": 418,
+      "answer": "It will be an opportunity"
+    },
+    {
+      "page": 419,
+      "answer": "Be resourceful"
+    },
+    {
+      "page": 420,
+      "answer": "Find more time"
+    },
+    {
+      "page": 421,
+      "answer": "You'll be happy you did"
+    },
+    {
+      "page": 422,
+      "answer": "Act as though it is already real"
+    },
+    {
+      "page": 423,
+      "answer": "Know when it's time to go"
+    },
+    {
+      "page": 424,
+      "answer": "Your actions will improve things"
+    },
+    {
+      "page": 425,
+      "answer": "Better things are seeking you out"
+    },
+    {
+      "page": 426,
+      "answer": "Related issues may surface"
+    },
+    {
+      "page": 427,
+      "answer": "It could be extraordinary"
+    },
+    {
+      "page": 428,
+      "answer": "Do it early"
+    },
+    {
+      "page": 429,
+      "answer": "There is more to know"
+    },
+    {
+      "page": 430,
+      "answer": "Collaboration will be the key"
+    },
+    {
+      "page": 431,
+      "answer": "A substantial effort will be required"
+    },
+    {
+      "page": 432,
+      "answer": "Know no limitations"
+    },
+    {
+      "page": 433,
+      "answer": "Remain flexible"
+    },
+    {
+      "page": 434,
+      "answer": "The circumstances will change very quickly"
+    },
+    {
+      "page": 435,
+      "answer": "Avoid the first solution"
+    },
+    {
+      "page": 436,
+      "answer": "Press for closure"
+    },
+    {
+      "page": 437,
+      "answer": "The situation is unclear"
+    },
+    {
+      "page": 438,
+      "answer": "It'll change your luck"
+    },
+    {
+      "page": 439,
+      "answer": "Others will depend on your choices"
+    },
+    {
+      "page": 440,
+      "answer": "Listen carefully then you will know"
+    },
+    {
+      "page": 441,
+      "answer": "Don't get caught up in the details"
+    },
+    {
+      "page": 442,
+      "answer": "Respect the rules"
+    },
+    {
+      "page": 443,
+      "answer": "You will need to accommodate"
+    },
+    {
+      "page": 444,
+      "answer": "It's not worth a struggle"
+    },
+    {
+      "page": 445,
+      "answer": "You'll get the final word"
+    },
+    {
+      "page": 446,
+      "answer": "You'll have to compromise"
+    },
+    {
+      "page": 447,
+      "answer": "Be delightfully sure of it"
+    },
+    {
+      "page": 448,
+      "answer": "There is a small price to pay"
+    },
+    {
+      "page": 449,
+      "answer": "It is something you won't forget"
+    },
+    {
+      "page": 450,
+      "answer": "Laugh about it"
+    },
+    {
+      "page": 451,
+      "answer": "It will affect how others see you"
+    },
+    {
+      "page": 452,
+      "answer": "Choose what makes you happy"
+    },
+    {
+      "page": 453,
+      "answer": "Remain objective"
+    },
+    {
+      "page": 454,
+      "answer": "Take charge"
+    },
+    {
+      "page": 455,
+      "answer": "You will not be disappointed"
+    },
+    {
+      "page": 456,
+      "answer": "Bet on it"
+    },
+    {
+      "page": 457,
+      "answer": "It's up to you"
+    },
+    {
+      "page": 458,
+      "answer": "Count to 10; Ask again"
+    },
+    {
+      "page": 459,
+      "answer": "Try a more unlikely solution"
+    },
+    {
+      "page": 460,
+      "answer": "Don't get caught up in your emotions"
+    },
+    {
+      "page": 461,
+      "answer": "You may have to drop other things"
+    },
+    {
+      "page": 462,
+      "answer": "Be deliberate"
+    },
+    {
+      "page": 463,
+      "answer": "Be on time"
+    },
+    {
+      "page": 464,
+      "answer": "Don't be distracted"
+    },
+    {
+      "page": 465,
+      "answer": "Be persistent"
+    },
+    {
+      "page": 466,
+      "answer": "Watch your step as you go"
+    },
+    {
+      "page": 467,
+      "answer": "You may be hanging on to an outdated ideal"
+    },
+    {
+      "page": 468,
+      "answer": "Don't let money decide it"
+    },
+    {
+      "page": 469,
+      "answer": "Know what's important to you"
+    },
+    {
+      "page": 470,
+      "answer": "You must act now"
+    },
+    {
+      "page": 471,
+      "answer": "Enjoy a new setting"
+    },
+    {
+      "page": 472,
+      "answer": "Follow through on your obligations"
+    },
+    {
+      "page": 473,
+      "answer": "Make a list of why not"
+    },
+    {
+      "page": 474,
+      "answer": "If you don't resist"
+    },
+    {
+      "page": 475,
+      "answer": "It could be a matter of pride"
+    },
+    {
+      "page": 476,
+      "answer": "It will create a stir"
+    },
+    {
+      "page": 477,
+      "answer": "Your heart isn't in it"
+    },
+    {
+      "page": 478,
+      "answer": "Accept a change to your routine"
+    },
+    {
+      "page": 479,
+      "answer": "Trust your original thought"
+    },
+    {
+      "page": 480,
+      "answer": "Be happy for another"
+    },
+    {
+      "page": 481,
+      "answer": "Don't wait"
+    },
+    {
+      "page": 482,
+      "answer": "Find out the facts"
+    },
+    {
+      "page": 483,
+      "answer": "Decide where you want to be and head in that direction"
+    },
+    {
+      "page": 484,
+      "answer": "Identify what matters about it"
+    },
+    {
+      "page": 485,
+      "answer": "Expect to settle"
+    },
+    {
+      "page": 486,
+      "answer": "Get more sleep"
+    },
+    {
+      "page": 487,
+      "answer": "The circumstances could change very quickly"
+    },
+    {
+      "page": 488,
+      "answer": "If it's too difficult, maybe it's not yours"
+    },
+    {
+      "page": 489,
+      "answer": "Not if you're alone"
+    },
+    {
+      "page": 490,
+      "answer": "Others will respect your choices"
+    },
+    {
+      "page": 491,
+      "answer": "Don't be concerned"
+    },
+    {
+      "page": 492,
+      "answer": "Make a contribution"
+    },
+    {
+      "page": 493,
+      "answer": "Choose your words carefully"
+    },
+    {
+      "page": 494,
+      "answer": "It is sensible"
+    },
+    {
+      "page": 495,
+      "answer": "Get a clearer view"
+    },
+    {
+      "page": 496,
+      "answer": "Be kind"
+    },
+    {
+      "page": 497,
+      "answer": "Prepare for the unexpected"
+    },
+    {
+      "page": 498,
+      "answer": "Don't ask for any more at this time"
+    },
+    {
+      "page": 499,
+      "answer": "It could cost you"
+    },
+    {
+      "page": 500,
+      "answer": "Sleep on it"
+    },
+    {
+      "page": 501,
+      "answer": "Don't be too practical"
+    },
+    {
+      "page": 502,
+      "answer": "Build something bigger"
+    },
+    {
+      "page": 503,
+      "answer": "Yes"
+    },
+    {
+      "page": 504,
+      "answer": "Look for what may be hidden"
+    },
+    {
+      "page": 505,
+      "answer": "Let your emotions guide you"
+    },
+    {
+      "page": 506,
+      "answer": "Of course"
+    },
+    {
+      "page": 507,
+      "answer": "Choose what will make you happy"
+    },
+    {
+      "page": 508,
+      "answer": "Realize that too many choices is as difficult as too few"
+    },
+    {
+      "page": 509,
+      "answer": "Shouldn't you be outside playing?"
+    },
+    {
+      "page": 510,
+      "answer": "Reconsider another possibility"
+    },
+    {
+      "page": 511,
+      "answer": "You could be disappointed"
+    },
+    {
+      "page": 512,
+      "answer": "Seek out more options"
+    },
+    {
+      "page": 513,
+      "answer": "Upgrade in any way you can"
+    },
+    {
+      "page": 514,
+      "answer": "Seek out the path of least resistance"
+    },
+    {
+      "page": 515,
+      "answer": "If it's not done well, don't do it at all"
+    },
+    {
+      "page": 516,
+      "answer": "You are sure to have support"
+    },
+    {
+      "page": 517,
+      "answer": "Make a list of why"
+    },
+    {
+      "page": 518,
+      "answer": "Be a good role model"
+    },
+    {
+      "page": 519,
+      "answer": "Don't take a chance"
+    },
+    {
+      "page": 520,
+      "answer": "There is a substantial link to another situation"
+    },
+    {
+      "page": 521,
+      "answer": "Gentle persistence will pay off"
+    },
+    {
+      "page": 522,
+      "answer": "Wait for a better offer"
+    },
+    {
+      "page": 523,
+      "answer": "How things turn out will depend on you"
+    },
+    {
+      "page": 524,
+      "answer": "Better to wait"
+    },
+    {
+      "page": 525,
+      "answer": "Investigate and then enjoy it"
+    },
+    {
+      "page": 526,
+      "answer": "You don't really care"
+    },
+    {
+      "page": 527,
+      "answer": "The chance will not come again soon"
+    },
+    {
+      "page": 528,
+      "answer": "Use your imagination"
+    },
+    {
+      "page": 529,
+      "answer": "You could find yourself unable to compromise"
+    },
+    {
+      "page": 530,
+      "answer": "It may be challenging, but you will find value in it"
+    },
+    {
+      "page": 531,
+      "answer": "Never"
+    },
+    {
+      "page": 532,
+      "answer": "Don't be too demanding"
+    },
+    {
+      "page": 533,
+      "answer": "The outcome will be positive"
+    },
+    {
+      "page": 534,
+      "answer": "It is not significant"
+    },
+    {
+      "page": 535,
+      "answer": "Reprioritize what is important"
+    },
+    {
+      "page": 536,
+      "answer": "It seems assured"
+    },
+    {
+      "page": 537,
+      "answer": "It isn't personal"
+    },
+    {
+      "page": 538,
+      "answer": "To ensure the best decision, be calm"
+    },
+    {
+      "page": 539,
+      "answer": "Uncover more details"
+    },
+    {
+      "page": 540,
+      "answer": "Negotiate a better deal"
+    },
+    {
+      "page": 541,
+      "answer": "Definitely"
+    },
+    {
+      "page": 542,
+      "answer": "It may already be a done deal"
+    },
+    {
+      "page": 543,
+      "answer": "Keep an open mind"
+    },
+    {
+      "page": 544,
+      "answer": "Too much attention is on the details"
+    },
+    {
+      "page": 545,
+      "answer": "Keep it light"
+    },
+    {
+      "page": 546,
+      "answer": "Doubt it"
+    },
+    {
+      "page": 547,
+      "answer": "Initiate an adventure"
+    },
+    {
+      "page": 548,
+      "answer": "Assistance would make your progress a success"
+    },
+    {
+      "page": 549,
+      "answer": "The best solution may be the obvious one"
+    },
+    {
+      "page": 550,
+      "answer": "Tell someone what it means to you"
+    },
+    {
+      "page": 551,
+      "answer": "Provided you say \"thank you"
+    },
+    {
+      "page": 552,
+      "answer": "You'll need to consider other ways"
+    },
+    {
+      "page": 553,
+      "answer": "It will sustain you"
+    },
+    {
+      "page": 554,
+      "answer": "Is it important to you?"
+    },
+    {
+      "page": 555,
+      "answer": "It is worth the trouble"
+    },
+    {
+      "page": 556,
+      "answer": "Be more generous"
+    },
+    {
+      "page": 557,
+      "answer": "Realize that too many choices can be as difficult as too few"
+    },
+    {
+      "page": 558,
+      "answer": "You'll need to take the initiative"
+    },
+    {
+      "page": 559,
+      "answer": "Don't give up your right to wait"
+    },
+    {
+      "page": 560,
+      "answer": "Create more space for it"
+    },
+    {
+      "page": 561,
+      "answer": "It is sure to make things interesting"
+    },
+    {
+      "page": 562,
+      "answer": "Be practical"
+    },
+    {
+      "page": 563,
+      "answer": "Do your best"
+    },
+    {
+      "page": 564,
+      "answer": "This is a good time to make a new plan"
+    },
+    {
+      "page": 565,
+      "answer": "You need more information"
+    },
+    {
+      "page": 566,
+      "answer": "You'll regret it"
+    },
+    {
+      "page": 567,
+      "answer": "Don't be too cautious"
+    },
+    {
+      "page": 568,
+      "answer": "There is good reason to be optimistic"
+    },
+    {
+      "page": 569,
+      "answer": "Don't ignore the obvious"
+    },
+    {
+      "page": 570,
+      "answer": "Favor the good things"
+    },
+    {
+      "page": 571,
+      "answer": "Don't let the moment pass"
+    },
+    {
+      "page": 572,
+      "answer": "A year from now it won't matter"
+    },
+    {
+      "page": 573,
+      "answer": "Focus on your home life"
+    },
+    {
+      "page": 574,
+      "answer": "Take more time to decide"
+    },
+    {
+      "page": 575,
+      "answer": "Allow yourself to rest first"
+    },
+    {
+      "page": 576,
+      "answer": "Watch and see what happens"
+    },
+    {
+      "page": 577,
+      "answer": "Yes, but don't force it"
+    },
+    {
+      "page": 578,
+      "answer": "Don't miss an opportunity"
+    },
+    {
+      "page": 579,
+      "answer": "You can do this on your own"
+    },
+    {
+      "page": 580,
+      "answer": "Don't doubt it"
+    },
+    {
+      "page": 581,
+      "answer": "You will have everything necessary for your success"
+    },
+    {
+      "page": 582,
+      "answer": "Shift your focus"
+    },
+    {
+      "page": 583,
+      "answer": "Whatever you do, the results will be lasting"
+    },
+    {
+      "page": 584,
+      "answer": "The best solution may not be the obvious one"
+    },
+    {
+      "page": 585,
+      "answer": "Nothing will compare"
+    },
+    {
+      "page": 586,
+      "answer": "Be tactful"
+    },
+    {
+      "page": 587,
+      "answer": "You'll overcome any obstacles"
+    },
+    {
+      "page": 588,
+      "answer": "Settle it soon"
+    },
+    {
+      "page": 589,
+      "answer": "You know better now than ever before"
+    },
+    {
+      "page": 590,
+      "answer": "It may be ambitious, but you will find value in it"
+    },
+    {
+      "page": 591,
+      "answer": "Limit the options"
+    },
+    {
+      "page": 592,
+      "answer": "It is not something to be taken lightly"
+    },
+    {
+      "page": 593,
+      "answer": "Upgrade any way you can"
+    },
+    {
+      "page": 594,
+      "answer": "It'll cost you"
+    },
+    {
+      "page": 595,
+      "answer": "You'll get what you settle for"
+    },
+    {
+      "page": 596,
+      "answer": "It is uncertain"
+    },
+    {
+      "page": 597,
+      "answer": "Ask your father"
+    },
+    {
+      "page": 598,
+      "answer": "If it's done well; If not, don't do it at all"
+    },
+    {
+      "page": 599,
+      "answer": "Follow through with your good intentions"
+    },
+    {
+      "page": 600,
+      "answer": "Take a closer look"
+    },
+    {
+      "page": 601,
+      "answer": "Don't hesitate"
+    },
+    {
+      "page": 602,
+      "answer": "You are favored"
+    },
+    {
+      "page": 603,
+      "answer": "Divert your attention"
+    },
+    {
+      "page": 604,
+      "answer": "Adopt an adventurous attitude"
+    },
+    {
+      "page": 605,
+      "answer": "Approach cautiously"
+    },
+    {
+      "page": 606,
+      "answer": "Don't forget to have fun"
+    },
+    {
+      "page": 607,
+      "answer": "Your actions will improve thin"
+    },
+    {
+      "page": 608,
+      "answer": "You may have opposition"
+    },
+    {
+      "page": 609,
+      "answer": "Don't resist"
+    },
+    {
+      "page": 610,
+      "answer": "No matter what"
+    },
+    {
+      "page": 611,
+      "answer": "Don't get caught up in your emotions"
+    },
+    {
+      "page": 612,
+      "answer": "Others will depend on your choices"
+    },
+    {
+      "page": 613,
+      "answer": "Be a good role model"
+    },
+    {
+      "page": 614,
+      "answer": "Count to 10; Ask again"
+    },
+    {
+      "page": 615,
+      "answer": "You'll have the enthusiasm you'll need"
+    },
+    {
+      "page": 616,
+      "answer": "It may already be a done deal"
+    },
+    {
+      "page": 617,
+      "answer": "It seems assured"
+    },
+    {
+      "page": 618,
+      "answer": "No matter what"
+    },
+    {
+      "page": 619,
+      "answer": "Shouldn't you be outside playing?"
+    },
+    {
+      "page": 620,
+      "answer": "Figure out a way"
+    },
+    {
+      "page": 621,
+      "answer": "Let your heart lead the way"
+    },
+    {
+      "page": 622,
+      "answer": "Approach cautiously"
+    },
+    {
+      "page": 623,
+      "answer": "Don't doubt it"
+    },
+    {
+      "page": 624,
+      "answer": "Follow the directions"
+    },
+    {
+      "page": 625,
+      "answer": "Keep an open mind"
+    },
+    {
+      "page": 626,
+      "answer": "Don't ask for any more at this time"
+    },
+    {
+      "page": 627,
+      "answer": "It is uncertain"
+    },
+    {
+      "page": 628,
+      "answer": "Find more time"
+    },
+    {
+      "page": 629,
+      "answer": "The circumstances will change very quickly"
+    },
+    {
+      "page": 630,
+      "answer": "That would be a waste of money"
+    },
+    {
+      "page": 631,
+      "answer": "Ask your father"
+    },
+    {
+      "page": 632,
+      "answer": "Follow through on your obligations"
+    },
+    {
+      "page": 633,
+      "answer": "Take a chance"
+    },
+    {
+      "page": 634,
+      "answer": "Keep it light"
+    },
+    {
+      "page": 635,
+      "answer": "Settle it soon"
+    },
+    {
+      "page": 636,
+      "answer": "It will remain unpredictable"
+    },
+    {
+      "page": 637,
+      "answer": "There will be obstacles to overcome"
+    },
+    {
+      "page": 638,
+      "answer": "Make no assumptions"
+    },
+    {
+      "page": 639,
+      "answer": "You must"
+    },
+    {
+      "page": 640,
+      "answer": "That's out of your control"
+    },
+    {
+      "page": 641,
+      "answer": "If you don't resist"
+    },
+    {
+      "page": 642,
+      "answer": "Consider it an opportunity"
+    },
+    {
+      "page": 643,
+      "answer": "Be practical"
+    },
+    {
+      "page": 644,
+      "answer": "Your actions will improve thin"
+    },
+    {
+      "page": 645,
+      "answer": "Setting priorities will be a necessary part of the process"
+    },
+    {
+      "page": 646,
+      "answer": "Listen carefully then you will know"
+    },
+    {
+      "page": 647,
+      "answer": "It is something you won't forget"
+    },
+    {
+      "page": 648,
+      "answer": "To ensure the best decision, be calm"
+    },
+    {
+      "page": 649,
+      "answer": "Mishaps are highly probable"
+    },
+    {
+      "page": 650,
+      "answer": "Conserve your resources"
+    },
+    {
+      "page": 651,
+      "answer": "Know when it's time to go"
+    },
+    {
+      "page": 652,
+      "answer": "Don't be distracted"
+    },
+    {
+      "page": 653,
+      "answer": "You deserve the best"
+    },
+    {
+      "page": 654,
+      "answer": "Too much attention is on the details"
+    },
+    {
+      "page": 655,
+      "answer": "Be patient"
+    },
+    {
+      "page": 656,
+      "answer": "It's not worth a struggle"
+    },
+    {
+      "page": 657,
+      "answer": "Choose your words carefully"
+    },
+    {
+      "page": 658,
+      "answer": "Others may not approve"
+    },
+    {
+      "page": 659,
+      "answer": "Move on"
+    },
+    {
+      "page": 660,
+      "answer": "Wait for a better offer"
+    },
+    {
+      "page": 661,
+      "answer": "Sleep on it"
+    },
+    {
+      "page": 662,
+      "answer": "Act as though it is already real"
+    },
+    {
+      "page": 663,
+      "answer": "It would be better to focus on your work"
+    },
+    {
+      "page": 664,
+      "answer": "Realize that too many choices can be as difficult as too few"
+    },
+    {
+      "page": 665,
+      "answer": "Don't overdo it"
+    },
+    {
+      "page": 666,
+      "answer": "Don't let money decide it"
+    },
+    {
+      "page": 667,
+      "answer": "Investigate and then enjoy it"
+    },
+    {
+      "page": 668,
+      "answer": "It will affect how others see you"
+    },
+    {
+      "page": 669,
+      "answer": "You'll get what you settle for"
+    },
+    {
+      "page": 670,
+      "answer": "Reconsider another possibility"
+    },
+    {
+      "page": 671,
+      "answer": "You need more information"
+    },
+    {
+      "page": 672,
+      "answer": "Explore it with playful curiosity"
+    },
+    {
+      "page": 673,
+      "answer": "Listen more carefully; Then you will know"
+    },
+    {
+      "page": 674,
+      "answer": "Why is it important to you?"
+    },
+    {
+      "page": 675,
+      "answer": "Don't wait"
+    },
+    {
+      "page": 676,
+      "answer": "The situation is unclear"
+    },
+    {
+      "page": 677,
+      "answer": "It will be a pleasure"
+    },
+    {
+      "page": 678,
+      "answer": "Make a list of why"
+    },
+    {
+      "page": 679,
+      "answer": "Startling events may occur as a result"
+    },
+    {
+      "page": 680,
+      "answer": "It will be an opportunity"
+    },
+    {
+      "page": 681,
+      "answer": "Deal with it later"
+    },
+    {
+      "page": 682,
+      "answer": "It may be challenging, but you will find value in it"
+    },
+    {
+      "page": 683,
+      "answer": "A year from now it won't matter"
+    },
+    {
+      "page": 684,
+      "answer": "The answer may come to you in another language"
+    },
+    {
+      "page": 685,
+      "answer": "Don't ignore the obvious"
+    },
+    {
+      "page": 686,
+      "answer": "If it's too difficult, maybe it's not yours"
+    },
+    {
+      "page": 687,
+      "answer": "You are too close to see"
+    },
+    {
+      "page": 688,
+      "answer": "Identify what matters about it"
+    },
+    {
+      "page": 689,
+      "answer": "Take the lead"
+    },
+    {
+      "page": 690,
+      "answer": "If it's done well; If not, don't do it at all"
+    },
+    {
+      "page": 691,
+      "answer": "Give it all you've got"
+    },
+    {
+      "page": 692,
+      "answer": "Seek out more options"
+    },
+    {
+      "page": 693,
+      "answer": "You'll need to take the initiative"
+    },
+    {
+      "page": 694,
+      "answer": "Are you ready?"
+    },
+    {
+      "page": 695,
+      "answer": "Be tactful"
+    },
+    {
+      "page": 696,
+      "answer": "Be kind"
+    },
+    {
+      "page": 697,
+      "answer": "Others will respect your choices"
+    },
+    {
+      "page": 698,
+      "answer": "Avoid the first solution"
+    },
+    {
+      "page": 699,
+      "answer": "Do your best"
+    },
+    {
+      "page": 700,
+      "answer": "Find out the facts"
+    }
+  ]
+}

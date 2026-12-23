@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Nocturne Oracle</string>
+    <string name="cd_cat_loading">A black cat walks into the center of the screen and looks at you with glowing yellow eyes</string>
+    <string name="cd_language_toggle">Toggle language between Farsi and English</string>
+    <string name="cd_mute_toggle">Toggle audio mute</string>
+    <string name="cd_shake_orb">Glowing purple gelatinous orb. Shake phone or press and hold to reveal an answer.</string>
+</resources>

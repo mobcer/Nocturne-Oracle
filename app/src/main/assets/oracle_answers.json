@@ -1,0 +1,2961 @@
+{
+  "titleEn": "Nocturne Oracle",
+  "titleFa": "اوراکل شبانه",
+  "totalCount": 492,
+  "classicCount": 292,
+  "originalCount": 200,
+  "entries": [
+    {
+      "id": 1,
+      "origin": "classic",
+      "en": "A strong commitment will achieve good results",
+      "fa": "تعهد عمیق نتیجه های درخشانی به همراه دارد"
+    },
+    {
+      "id": 2,
+      "origin": "classic",
+      "en": "A substantial effort will be required",
+      "fa": "تلاشی جدی و پیگیر در پیش است"
+    },
+    {
+      "id": 3,
+      "origin": "classic",
+      "en": "A year from now it will not matter",
+      "fa": "یک سال دیگر این موضوع دیگر اهمیتی نخواهد داشت"
+    },
+    {
+      "id": 4,
+      "origin": "classic",
+      "en": "Absolutely not",
+      "fa": "به هیچ وجه"
+    },
+    {
+      "id": 5,
+      "origin": "classic",
+      "en": "Accept a change to your routine",
+      "fa": "تغییر در عادت های همیشگی را بپذیر"
+    },
+    {
+      "id": 6,
+      "origin": "classic",
+      "en": "Act as though it is already real",
+      "fa": "چنان رفتار کن که گویی همین حالا رخ داده است"
+    },
+    {
+      "id": 7,
+      "origin": "classic",
+      "en": "Adopt an adventurous attitude",
+      "fa": "با روحیه ای ماجراجویانه پیش برو"
+    },
+    {
+      "id": 8,
+      "origin": "classic",
+      "en": "Aim higher",
+      "fa": "هدف را بالاتر بگیر"
+    },
+    {
+      "id": 9,
+      "origin": "classic",
+      "en": "Allow yourself to rest first",
+      "fa": "نخست به خودت فرصت استراحت بده"
+    },
+    {
+      "id": 10,
+      "origin": "classic",
+      "en": "Approach cautiously",
+      "fa": "با احتیاط نزدیک شو"
+    },
+    {
+      "id": 11,
+      "origin": "classic",
+      "en": "Are you ready?",
+      "fa": "آیا آماده ای؟"
+    },
+    {
+      "id": 12,
+      "origin": "classic",
+      "en": "Arrive early",
+      "fa": "زودتر در محل حاضر شو"
+    },
+    {
+      "id": 13,
+      "origin": "classic",
+      "en": "Ask for help",
+      "fa": "کمک بخواه"
+    },
+    {
+      "id": 14,
+      "origin": "classic",
+      "en": "Ask your father",
+      "fa": "از پدرت مشورت بگیر"
+    },
+    {
+      "id": 15,
+      "origin": "classic",
+      "en": "Ask your mother",
+      "fa": "از مادرت مشورت بگیر"
+    },
+    {
+      "id": 16,
+      "origin": "classic",
+      "en": "Assistance would make your progress a success",
+      "fa": "همراهی دیگران مسیرت را به موفقیت می رساند"
+    },
+    {
+      "id": 17,
+      "origin": "classic",
+      "en": "Avoid the first solution",
+      "fa": "از نخستین راه حلی که به ذهنت می رسد بگذر"
+    },
+    {
+      "id": 18,
+      "origin": "classic",
+      "en": "Be a good role model",
+      "fa": "الگویی شایسته باش"
+    },
+    {
+      "id": 19,
+      "origin": "classic",
+      "en": "Be a good sport",
+      "fa": "با جوانمردی و روی خوش بپذیر"
+    },
+    {
+      "id": 20,
+      "origin": "classic",
+      "en": "Be content to leave well enough alone",
+      "fa": "همین قدر که هست را کافی بدان و دست نزن"
+    },
+    {
+      "id": 21,
+      "origin": "classic",
+      "en": "Be deliberate",
+      "fa": "با تامل و نیت روشن قدم بردار"
+    },
+    {
+      "id": 22,
+      "origin": "classic",
+      "en": "Be delightfully sure of it",
+      "fa": "با اطمینانی دلنشین به آن باور داشته باش"
+    },
+    {
+      "id": 23,
+      "origin": "classic",
+      "en": "Be happy for another",
+      "fa": "برای شادی دیگری خرسند باش"
+    },
+    {
+      "id": 24,
+      "origin": "classic",
+      "en": "Be kind",
+      "fa": "مهربان باش"
+    },
+    {
+      "id": 25,
+      "origin": "classic",
+      "en": "Be more generous",
+      "fa": "بخشنده تر باش"
+    },
+    {
+      "id": 26,
+      "origin": "classic",
+      "en": "Be on time",
+      "fa": "به موقع حاضر شو"
+    },
+    {
+      "id": 27,
+      "origin": "classic",
+      "en": "Be patient",
+      "fa": "صبور باش"
+    },
+    {
+      "id": 28,
+      "origin": "classic",
+      "en": "Be persistent",
+      "fa": "پافشاری کن و ادامه بده"
+    },
+    {
+      "id": 29,
+      "origin": "classic",
+      "en": "Be practical",
+      "fa": "واقع بین و عملگرا باش"
+    },
+    {
+      "id": 30,
+      "origin": "classic",
+      "en": "Be resourceful",
+      "fa": "خلاق و چاره جو باش"
+    },
+    {
+      "id": 31,
+      "origin": "classic",
+      "en": "Be tactful",
+      "fa": "با درایت و ظرافت برخورد کن"
+    },
+    {
+      "id": 32,
+      "origin": "classic",
+      "en": "Be your own best advocate",
+      "fa": "خودت بهترین حامی خویش باش"
+    },
+    {
+      "id": 33,
+      "origin": "classic",
+      "en": "Bet on it",
+      "fa": "رویش حساب کن"
+    },
+    {
+      "id": 34,
+      "origin": "classic",
+      "en": "Better things are seeking you out",
+      "fa": "چیزهای بهتری در جستجوی تو هستند"
+    },
+    {
+      "id": 35,
+      "origin": "classic",
+      "en": "Better to wait",
+      "fa": "بهتر است صبر کنی"
+    },
+    {
+      "id": 36,
+      "origin": "classic",
+      "en": "Build something bigger",
+      "fa": "بنایی بزرگ تر بساز"
+    },
+    {
+      "id": 37,
+      "origin": "classic",
+      "en": "Cast your net wider",
+      "fa": "دامنه انتخابت را گسترده تر کن"
+    },
+    {
+      "id": 38,
+      "origin": "classic",
+      "en": "Choose what makes you happy",
+      "fa": "آنچه تو را شاد می کند برگزین"
+    },
+    {
+      "id": 39,
+      "origin": "classic",
+      "en": "Choose whatever will help you to grow",
+      "fa": "هر چه تو را رشد می دهد انتخاب کن"
+    },
+    {
+      "id": 40,
+      "origin": "classic",
+      "en": "Choose your words carefully",
+      "fa": "واژگان خود را با دقت برگزین"
+    },
+    {
+      "id": 41,
+      "origin": "classic",
+      "en": "Collaboration will be the key",
+      "fa": "کلید کار در همکاری است"
+    },
+    {
+      "id": 42,
+      "origin": "classic",
+      "en": "Conserve your resources",
+      "fa": "منابع و توانت را ذخیره کن"
+    },
+    {
+      "id": 43,
+      "origin": "classic",
+      "en": "Consider it an opportunity",
+      "fa": "آن را یک فرصت ببین"
+    },
+    {
+      "id": 44,
+      "origin": "classic",
+      "en": "Count to ten, then ask again",
+      "fa": "تا ده بشمار و دوباره بپرس"
+    },
+    {
+      "id": 45,
+      "origin": "classic",
+      "en": "Create more space for it",
+      "fa": "فضای بیشتری برایش باز کن"
+    },
+    {
+      "id": 46,
+      "origin": "classic",
+      "en": "Deal with it later",
+      "fa": "بعدا به آن رسیدگی کن"
+    },
+    {
+      "id": 47,
+      "origin": "classic",
+      "en": "Decide where you want to be and head in that direction",
+      "fa": "مقصد را روشن کن و همان سو قدم بردار"
+    },
+    {
+      "id": 48,
+      "origin": "classic",
+      "en": "Definitely",
+      "fa": "بی تردید"
+    },
+    {
+      "id": 49,
+      "origin": "classic",
+      "en": "Divert your attention",
+      "fa": "توجهت را به سویی دیگر معطوف کن"
+    },
+    {
+      "id": 50,
+      "origin": "classic",
+      "en": "Do it early",
+      "fa": "آن را زودتر انجام بده"
+    },
+    {
+      "id": 51,
+      "origin": "classic",
+      "en": "Do your best",
+      "fa": "تمام توانت را به کار بگیر"
+    },
+    {
+      "id": 52,
+      "origin": "classic",
+      "en": "Do your best to set the standard",
+      "fa": "چنان عمل کن که معیار دیگران شوی"
+    },
+    {
+      "id": 53,
+      "origin": "classic",
+      "en": "Do not ask for any more at this time",
+      "fa": "فعلا بیش از این نخواه"
+    },
+    {
+      "id": 54,
+      "origin": "classic",
+      "en": "Do not be concerned",
+      "fa": "نگران نباش"
+    },
+    {
+      "id": 55,
+      "origin": "classic",
+      "en": "Do not be distracted",
+      "fa": "پرت و پراکنده نشو"
+    },
+    {
+      "id": 56,
+      "origin": "classic",
+      "en": "Do not be pressured into acting too quickly",
+      "fa": "اجازه نده فشار دیگران تو را شتابزده کند"
+    },
+    {
+      "id": 57,
+      "origin": "classic",
+      "en": "Do not be ridiculous",
+      "fa": "از منطق دور نشو"
+    },
+    {
+      "id": 58,
+      "origin": "classic",
+      "en": "Do not be too cautious",
+      "fa": "بیش از اندازه محتاط نباش"
+    },
+    {
+      "id": 59,
+      "origin": "classic",
+      "en": "Do not be too critical",
+      "fa": "بیش از حد سخت گیر و منتقد نباش"
+    },
+    {
+      "id": 60,
+      "origin": "classic",
+      "en": "Do not be too demanding",
+      "fa": "توقع را بالا نبر"
+    },
+    {
+      "id": 61,
+      "origin": "classic",
+      "en": "Do not be too practical",
+      "fa": "همه چیز را تنها با منطق خشک نسنج"
+    },
+    {
+      "id": 62,
+      "origin": "classic",
+      "en": "Do not bet on it",
+      "fa": "رویش حساب نکن"
+    },
+    {
+      "id": 63,
+      "origin": "classic",
+      "en": "Do not doubt it",
+      "fa": "تردیدی به خود راه نده"
+    },
+    {
+      "id": 64,
+      "origin": "classic",
+      "en": "Do not forget to have fun",
+      "fa": "فراموش نکن از مسیر لذت ببری"
+    },
+    {
+      "id": 65,
+      "origin": "classic",
+      "en": "Do not get caught up in the details",
+      "fa": "در جزئیات گرفتار نشو"
+    },
+    {
+      "id": 66,
+      "origin": "classic",
+      "en": "Do not get caught up in your emotions",
+      "fa": "اجازه نده هیجان ها تصمیم را در دست بگیرند"
+    },
+    {
+      "id": 67,
+      "origin": "classic",
+      "en": "Do not give up your right to wait",
+      "fa": "حق خود برای درنگ کردن را رها نکن"
+    },
+    {
+      "id": 68,
+      "origin": "classic",
+      "en": "Do not hesitate",
+      "fa": "درنگ نکن"
+    },
+    {
+      "id": 69,
+      "origin": "classic",
+      "en": "Do not ignore the obvious",
+      "fa": "حقیقت آشکار را نادیده نگیر"
+    },
+    {
+      "id": 70,
+      "origin": "classic",
+      "en": "Do not leave room for regret",
+      "fa": "جایی برای پشیمانی باقی نگذار"
+    },
+    {
+      "id": 71,
+      "origin": "classic",
+      "en": "Do not let it be ruined by reason",
+      "fa": "نگذار منطق سرد این جادو را خاموش کند"
+    },
+    {
+      "id": 72,
+      "origin": "classic",
+      "en": "Do not let money decide it",
+      "fa": "نگذار پول تصمیم نهایی را بگیرد"
+    },
+    {
+      "id": 73,
+      "origin": "classic",
+      "en": "Do not let the moment pass",
+      "fa": "این لحظه را از دست نده"
+    },
+    {
+      "id": 74,
+      "origin": "classic",
+      "en": "Do not miss an opportunity",
+      "fa": "فرصت را از کف نده"
+    },
+    {
+      "id": 75,
+      "origin": "classic",
+      "en": "Do not overdo it",
+      "fa": "زیاده روی نکن"
+    },
+    {
+      "id": 76,
+      "origin": "classic",
+      "en": "Do not resist",
+      "fa": "مقاومت نکن"
+    },
+    {
+      "id": 77,
+      "origin": "classic",
+      "en": "Do not take a chance",
+      "fa": "این خطر را نپذیر"
+    },
+    {
+      "id": 78,
+      "origin": "classic",
+      "en": "Do not wait",
+      "fa": "صبر نکن"
+    },
+    {
+      "id": 79,
+      "origin": "classic",
+      "en": "Do not waste your time",
+      "fa": "وقت خود را هدر نده"
+    },
+    {
+      "id": 80,
+      "origin": "classic",
+      "en": "Doubt it",
+      "fa": "بعید به نظر می رسد"
+    },
+    {
+      "id": 81,
+      "origin": "classic",
+      "en": "Enjoy a new setting",
+      "fa": "از فضای تازه لذت ببر"
+    },
+    {
+      "id": 82,
+      "origin": "classic",
+      "en": "Enjoy the experience",
+      "fa": "از این تجربه لذت ببر"
+    },
+    {
+      "id": 83,
+      "origin": "classic",
+      "en": "Expect to settle",
+      "fa": "باید به کمتر از انتظار بسنده کنی"
+    },
+    {
+      "id": 84,
+      "origin": "classic",
+      "en": "Explore it with playful curiosity",
+      "fa": "با کنجکاوی و شور کودکانه کاوش کن"
+    },
+    {
+      "id": 85,
+      "origin": "classic",
+      "en": "Favor the good things",
+      "fa": "روی زیبایی ها و نیکی ها تمرکز کن"
+    },
+    {
+      "id": 86,
+      "origin": "classic",
+      "en": "Figure out a way",
+      "fa": "راهی برایش پیدا کن"
+    },
+    {
+      "id": 87,
+      "origin": "classic",
+      "en": "Find more time",
+      "fa": "زمان بیشتری اختصاص بده"
+    },
+    {
+      "id": 88,
+      "origin": "classic",
+      "en": "Find out the facts",
+      "fa": "حقیقت ماجرا را دریاب"
+    },
+    {
+      "id": 89,
+      "origin": "classic",
+      "en": "Finish something else first",
+      "fa": "نخست کار ناتمام دیگری را به پایان برسان"
+    },
+    {
+      "id": 90,
+      "origin": "classic",
+      "en": "Focus on your home life",
+      "fa": "توجهت را بر آرامش خانه بگذار"
+    },
+    {
+      "id": 91,
+      "origin": "classic",
+      "en": "Focus your attention",
+      "fa": "تمرکزت را جمع کن"
+    },
+    {
+      "id": 92,
+      "origin": "classic",
+      "en": "Follow another person lead",
+      "fa": "این بار پیرو راه دیگری باش"
+    },
+    {
+      "id": 93,
+      "origin": "classic",
+      "en": "Follow the advice of experts",
+      "fa": "توصیه اهل فن را بشنو"
+    },
+    {
+      "id": 94,
+      "origin": "classic",
+      "en": "Follow the directions",
+      "fa": "مطابق راهنما پیش برو"
+    },
+    {
+      "id": 95,
+      "origin": "classic",
+      "en": "Follow through on your obligations",
+      "fa": "به تعهدات خود وفادار بمان"
+    },
+    {
+      "id": 96,
+      "origin": "classic",
+      "en": "Follow through with your good intentions",
+      "fa": "نیت نیکت را به عمل برسان"
+    },
+    {
+      "id": 97,
+      "origin": "classic",
+      "en": "Gentle persistence will pay off",
+      "fa": "پشتکار آرام سرانجام ثمر می دهد"
+    },
+    {
+      "id": 98,
+      "origin": "classic",
+      "en": "Get a clearer view",
+      "fa": "از فاصله ای دورتر نگاه روشن تری به دست آور"
+    },
+    {
+      "id": 99,
+      "origin": "classic",
+      "en": "Get it in writing",
+      "fa": "آن را مکتوب کن"
+    },
+    {
+      "id": 100,
+      "origin": "classic",
+      "en": "Get more sleep",
+      "fa": "بیشتر بخواب و تجدید قوا کن"
+    },
+    {
+      "id": 101,
+      "origin": "classic",
+      "en": "Give it all you have got",
+      "fa": "همه وجودت را در این راه بگذار"
+    },
+    {
+      "id": 102,
+      "origin": "classic",
+      "en": "Good things are seeking you out",
+      "fa": "رویدادهای خوب خودشان تو را می یابند"
+    },
+    {
+      "id": 103,
+      "origin": "classic",
+      "en": "How things turn out will depend on you",
+      "fa": "سرانجام این داستان به انتخاب خودت بستگی دارد"
+    },
+    {
+      "id": 104,
+      "origin": "classic",
+      "en": "Identify what matters about it",
+      "fa": "بفهم چه چیز در این میان واقعا مهم است"
+    },
+    {
+      "id": 105,
+      "origin": "classic",
+      "en": "Do it well, or do not do it at all",
+      "fa": "یا درست انجامش بده یا اصلا رهایش کن"
+    },
+    {
+      "id": 106,
+      "origin": "classic",
+      "en": "If it is too difficult, maybe it is not yours",
+      "fa": "اگر بیش از حد دشوار است شاید سهم تو نباشد"
+    },
+    {
+      "id": 107,
+      "origin": "classic",
+      "en": "If you do as you are told",
+      "fa": "اگر چنان کنی که گفته شد"
+    },
+    {
+      "id": 108,
+      "origin": "classic",
+      "en": "If you do not resist",
+      "fa": "اگر سر ناسازگاری نگذاری"
+    },
+    {
+      "id": 109,
+      "origin": "classic",
+      "en": "Initiate an adventure",
+      "fa": "آغازگر یک ماجراجویی تازه باش"
+    },
+    {
+      "id": 110,
+      "origin": "classic",
+      "en": "Investigate and then enjoy it",
+      "fa": "نخست بررسی کن و سپس از آن لذت ببر"
+    },
+    {
+      "id": 111,
+      "origin": "classic",
+      "en": "Is it important to you?",
+      "fa": "آیا این برایت واقعا مهم است؟"
+    },
+    {
+      "id": 112,
+      "origin": "classic",
+      "en": "It cannot fail",
+      "fa": "شکست در این کار ناممکن است"
+    },
+    {
+      "id": 113,
+      "origin": "classic",
+      "en": "It could be a matter of pride",
+      "fa": "شاید تنها مسئله غرور در میان باشد"
+    },
+    {
+      "id": 114,
+      "origin": "classic",
+      "en": "It could be extraordinary",
+      "fa": "ممکن است فوق العاده شود"
+    },
+    {
+      "id": 115,
+      "origin": "classic",
+      "en": "It could cost you",
+      "fa": "ممکن است برایت هزینه داشته باشد"
+    },
+    {
+      "id": 116,
+      "origin": "classic",
+      "en": "You may have to do something you have never done",
+      "fa": "شاید لازم باشد کاری را امتحان کنی که تاکنون نکرده ای"
+    },
+    {
+      "id": 117,
+      "origin": "classic",
+      "en": "It is certain",
+      "fa": "قطعی است"
+    },
+    {
+      "id": 118,
+      "origin": "classic",
+      "en": "It is not significant",
+      "fa": "چندان اهمیتی ندارد"
+    },
+    {
+      "id": 119,
+      "origin": "classic",
+      "en": "It is not something to be taken lightly",
+      "fa": "موضوعی نیست که سرسری گرفته شود"
+    },
+    {
+      "id": 120,
+      "origin": "classic",
+      "en": "It is sensible",
+      "fa": "منطقی و سنجیده است"
+    },
+    {
+      "id": 121,
+      "origin": "classic",
+      "en": "It is significant",
+      "fa": "اهمیت بالایی دارد"
+    },
+    {
+      "id": 122,
+      "origin": "classic",
+      "en": "It is something you will not forget",
+      "fa": "اتفاقی است که از یاد نخواهی برد"
+    },
+    {
+      "id": 123,
+      "origin": "classic",
+      "en": "It is sure to make things interesting",
+      "fa": "بی شک اوضاع را بسیار جالب خواهد کرد"
+    },
+    {
+      "id": 124,
+      "origin": "classic",
+      "en": "It is uncertain",
+      "fa": "هنوز روشن نیست"
+    },
+    {
+      "id": 125,
+      "origin": "classic",
+      "en": "It is worth the trouble",
+      "fa": "ارزش این زحمت را دارد"
+    },
+    {
+      "id": 126,
+      "origin": "classic",
+      "en": "It is not personal",
+      "fa": "مسئله شخصی نیست"
+    },
+    {
+      "id": 127,
+      "origin": "classic",
+      "en": "It may already be a done deal",
+      "fa": "شاید پیشاپیش قطعی شده باشد"
+    },
+    {
+      "id": 128,
+      "origin": "classic",
+      "en": "It may be ambitious, but you will find value in it",
+      "fa": "شاید بلندپروازانه باشد اما ارزشش را پیدا خواهی کرد"
+    },
+    {
+      "id": 129,
+      "origin": "classic",
+      "en": "It may be challenging, but you will find value in it",
+      "fa": "شاید دشوار باشد اما در آن گوهری می یابی"
+    },
+    {
+      "id": 130,
+      "origin": "classic",
+      "en": "It may not be logical",
+      "fa": "شاید از نظر منطقی درست نباشد"
+    },
+    {
+      "id": 131,
+      "origin": "classic",
+      "en": "It seems assured",
+      "fa": "به نظر می رسد تضمین شده باشد"
+    },
+    {
+      "id": 132,
+      "origin": "classic",
+      "en": "It will affect how others see you",
+      "fa": "بر نگاه دیگران به تو اثر می گذارد"
+    },
+    {
+      "id": 133,
+      "origin": "classic",
+      "en": "It will be a pleasure",
+      "fa": "لذت بخش خواهد بود"
+    },
+    {
+      "id": 134,
+      "origin": "classic",
+      "en": "It will be an opportunity",
+      "fa": "فرصتی پیش رویت می گشاید"
+    },
+    {
+      "id": 135,
+      "origin": "classic",
+      "en": "It will bring good luck",
+      "fa": "خوش اقبالی به همراه می آورد"
+    },
+    {
+      "id": 136,
+      "origin": "classic",
+      "en": "It will create a stir",
+      "fa": "سر و صدای زیادی به پا می کند"
+    },
+    {
+      "id": 137,
+      "origin": "classic",
+      "en": "It will remain unpredictable",
+      "fa": "پیش بینی ناپذیر باقی می ماند"
+    },
+    {
+      "id": 138,
+      "origin": "classic",
+      "en": "It will sustain you",
+      "fa": "تو را استوار و زنده نگاه می دارد"
+    },
+    {
+      "id": 139,
+      "origin": "classic",
+      "en": "It will work itself out",
+      "fa": "خود به خود حل می شود"
+    },
+    {
+      "id": 140,
+      "origin": "classic",
+      "en": "It will not matter when you do, but that you do",
+      "fa": "زمان انجامش مهم نیست مهم آن است که انجامش دهی"
+    },
+    {
+      "id": 141,
+      "origin": "classic",
+      "en": "It would be better to focus on your work",
+      "fa": "بهتر است بر کار خود تمرکز کنی"
+    },
+    {
+      "id": 142,
+      "origin": "classic",
+      "en": "It would be inadvisable",
+      "fa": "انجامش چندان صلاح نیست"
+    },
+    {
+      "id": 143,
+      "origin": "classic",
+      "en": "It will change your luck",
+      "fa": "اقبالت را دگرگون می کند"
+    },
+    {
+      "id": 144,
+      "origin": "classic",
+      "en": "It will cost you",
+      "fa": "بهایی دارد که باید بپردازی"
+    },
+    {
+      "id": 145,
+      "origin": "classic",
+      "en": "It is a good time to make plans",
+      "fa": "زمان مناسبی برای برنامه ریزی است"
+    },
+    {
+      "id": 146,
+      "origin": "classic",
+      "en": "It is going to be great",
+      "fa": "فوق العاده خواهد شد"
+    },
+    {
+      "id": 147,
+      "origin": "classic",
+      "en": "It is not worth a struggle",
+      "fa": "ارزش این همه کشمکش را ندارد"
+    },
+    {
+      "id": 148,
+      "origin": "classic",
+      "en": "It is time for you to go",
+      "fa": "وقت رفتن فرا رسیده است"
+    },
+    {
+      "id": 149,
+      "origin": "classic",
+      "en": "It is up to you",
+      "fa": "همه چیز به خودت بستگی دارد"
+    },
+    {
+      "id": 150,
+      "origin": "classic",
+      "en": "Keep an open mind",
+      "fa": "ذهنت را گشوده نگه دار"
+    },
+    {
+      "id": 151,
+      "origin": "classic",
+      "en": "Keep it light",
+      "fa": "ساده و سبک بگذران"
+    },
+    {
+      "id": 152,
+      "origin": "classic",
+      "en": "Keep it to yourself",
+      "fa": "این راز را نزد خودت نگه دار"
+    },
+    {
+      "id": 153,
+      "origin": "classic",
+      "en": "Know no limitations",
+      "fa": "مرزی برای خودت قائل نشو"
+    },
+    {
+      "id": 154,
+      "origin": "classic",
+      "en": "Know what is important to you",
+      "fa": "بدان چه چیز برای تو ارزش راستین دارد"
+    },
+    {
+      "id": 155,
+      "origin": "classic",
+      "en": "Know when it is time to go",
+      "fa": "بفهم چه زمانی وقت وداع است"
+    },
+    {
+      "id": 156,
+      "origin": "classic",
+      "en": "Laugh about it",
+      "fa": "به آن بخند و بگذر"
+    },
+    {
+      "id": 157,
+      "origin": "classic",
+      "en": "Leave behind old solutions",
+      "fa": "راه حل های کهنه را پشت سر بگذار"
+    },
+    {
+      "id": 158,
+      "origin": "classic",
+      "en": "Let it go",
+      "fa": "رهایش کن"
+    },
+    {
+      "id": 159,
+      "origin": "classic",
+      "en": "Let your emotions guide you",
+      "fa": "بگذار احساساتت راه را نشان دهند"
+    },
+    {
+      "id": 160,
+      "origin": "classic",
+      "en": "Let your heart lead the way",
+      "fa": "بگذار قلبت پیشگام شود"
+    },
+    {
+      "id": 161,
+      "origin": "classic",
+      "en": "Limit the options",
+      "fa": "گزینه ها را محدود کن"
+    },
+    {
+      "id": 162,
+      "origin": "classic",
+      "en": "Listen carefully, then you will know",
+      "fa": "با دقت گوش بسپار آنگاه خواهی دانست"
+    },
+    {
+      "id": 163,
+      "origin": "classic",
+      "en": "Look for what may be hidden",
+      "fa": "به دنبال آنچه پنهان است بگرد"
+    },
+    {
+      "id": 164,
+      "origin": "classic",
+      "en": "Make a contribution",
+      "fa": "سهمی در این میان ایفا کن"
+    },
+    {
+      "id": 165,
+      "origin": "classic",
+      "en": "Make a list of why",
+      "fa": "فهرستی از دلایل آری بنویس"
+    },
+    {
+      "id": 166,
+      "origin": "classic",
+      "en": "Make a list of why not",
+      "fa": "فهرستی از دلایل نه بنویس"
+    },
+    {
+      "id": 167,
+      "origin": "classic",
+      "en": "Make no assumptions",
+      "fa": "پیش داوری نکن"
+    },
+    {
+      "id": 168,
+      "origin": "classic",
+      "en": "Maybe",
+      "fa": "شاید"
+    },
+    {
+      "id": 169,
+      "origin": "classic",
+      "en": "Mishaps are highly probable",
+      "fa": "احتمال خطا و لغزش زیاد است"
+    },
+    {
+      "id": 170,
+      "origin": "classic",
+      "en": "Move on",
+      "fa": "به راهت ادامه بده"
+    },
+    {
+      "id": 171,
+      "origin": "classic",
+      "en": "Negotiate a better deal",
+      "fa": "برای توافقی بهتر چانه زنی کن"
+    },
+    {
+      "id": 172,
+      "origin": "classic",
+      "en": "Never",
+      "fa": "هرگز"
+    },
+    {
+      "id": 173,
+      "origin": "classic",
+      "en": "No matter what",
+      "fa": "هر چه باداباد"
+    },
+    {
+      "id": 174,
+      "origin": "classic",
+      "en": "Not if you are alone",
+      "fa": "اگر تنها باشی خیر"
+    },
+    {
+      "id": 175,
+      "origin": "classic",
+      "en": "Nothing will compare",
+      "fa": "هیچ چیز همتای آن نخواهد بود"
+    },
+    {
+      "id": 176,
+      "origin": "classic",
+      "en": "Now you can",
+      "fa": "اکنون زمانش رسیده است"
+    },
+    {
+      "id": 177,
+      "origin": "classic",
+      "en": "Of course",
+      "fa": "البته که بله"
+    },
+    {
+      "id": 178,
+      "origin": "classic",
+      "en": "Only do it once",
+      "fa": "تنها یک بار انجامش بده"
+    },
+    {
+      "id": 179,
+      "origin": "classic",
+      "en": "Others may not approve",
+      "fa": "شاید دیگران تایید نکنند"
+    },
+    {
+      "id": 180,
+      "origin": "classic",
+      "en": "Others will depend on your choices",
+      "fa": "دیگران به انتخاب تو چشم دوخته اند"
+    },
+    {
+      "id": 181,
+      "origin": "classic",
+      "en": "Others will respect your choices",
+      "fa": "دیگران به تصمیمت احترام می گذارند"
+    },
+    {
+      "id": 182,
+      "origin": "classic",
+      "en": "Pay attention to the details",
+      "fa": "به جزئیات ریز توجه کن"
+    },
+    {
+      "id": 183,
+      "origin": "classic",
+      "en": "Perhaps, when you are older",
+      "fa": "شاید سال هایی دورتر"
+    },
+    {
+      "id": 184,
+      "origin": "classic",
+      "en": "Pitch in whatever you can",
+      "fa": "هر اندازه می توانی یاری برسان"
+    },
+    {
+      "id": 185,
+      "origin": "classic",
+      "en": "Prepare for the unexpected",
+      "fa": "برای پیشامدهای غیرمنتظره آماده باش"
+    },
+    {
+      "id": 186,
+      "origin": "classic",
+      "en": "Press for closure",
+      "fa": "پیگیر پایان روشن این ماجرا باش"
+    },
+    {
+      "id": 187,
+      "origin": "classic",
+      "en": "Proceed at a more relaxed pace",
+      "fa": "آرام تر و بی شتاب پیش برو"
+    },
+    {
+      "id": 188,
+      "origin": "classic",
+      "en": "Provided you say thank you",
+      "fa": "به شرطی که سپاسگزاری کنی"
+    },
+    {
+      "id": 189,
+      "origin": "classic",
+      "en": "Pursue more variety",
+      "fa": "تنوع بیشتری را دنبال کن"
+    },
+    {
+      "id": 190,
+      "origin": "classic",
+      "en": "Put your feelings in the right place",
+      "fa": "احساساتت را در جای درست بنشان"
+    },
+    {
+      "id": 191,
+      "origin": "classic",
+      "en": "Realize that too many choices can be as difficult as too few",
+      "fa": "بدان فراوانی گزینه ها گاهی چون کمی آن دشوار است"
+    },
+    {
+      "id": 192,
+      "origin": "classic",
+      "en": "Reconsider another possibility",
+      "fa": "احتمال دیگری را نیز بسنج"
+    },
+    {
+      "id": 193,
+      "origin": "classic",
+      "en": "Reconsider your approach",
+      "fa": "در شیوه ات بازنگری کن"
+    },
+    {
+      "id": 194,
+      "origin": "classic",
+      "en": "Related issues may surface",
+      "fa": "مسائل حاشیه ای دیگری سر بر می آورند"
+    },
+    {
+      "id": 195,
+      "origin": "classic",
+      "en": "Remain flexible",
+      "fa": "انعطاف پذیر بمان"
+    },
+    {
+      "id": 196,
+      "origin": "classic",
+      "en": "Remain objective",
+      "fa": "بی طرف و روشن بین بمان"
+    },
+    {
+      "id": 197,
+      "origin": "classic",
+      "en": "Remove your own obstacles",
+      "fa": "موانعی را که خود ساخته ای بردار"
+    },
+    {
+      "id": 198,
+      "origin": "classic",
+      "en": "Reprioritize what is important",
+      "fa": "اولویت هایت را از نو بچین"
+    },
+    {
+      "id": 199,
+      "origin": "classic",
+      "en": "Respect the fundamentals",
+      "fa": "به اصول پایه پایبند بمان"
+    },
+    {
+      "id": 200,
+      "origin": "classic",
+      "en": "Respect the rules",
+      "fa": "قواعد بازی را محترم بشمار"
+    },
+    {
+      "id": 201,
+      "origin": "classic",
+      "en": "Reveal your thoughts to a trusted confidante",
+      "fa": "اندیشه ات را با رازداری مطمئن در میان بگذار"
+    },
+    {
+      "id": 202,
+      "origin": "classic",
+      "en": "Save your energy",
+      "fa": "نیرویت را بیهوده خرج نکن"
+    },
+    {
+      "id": 203,
+      "origin": "classic",
+      "en": "Seek out more options",
+      "fa": "به دنبال گزینه های بیشتری باش"
+    },
+    {
+      "id": 204,
+      "origin": "classic",
+      "en": "Seek out the path of least resistance",
+      "fa": "راهی را برگزین که کمترین اصطکاک را دارد"
+    },
+    {
+      "id": 205,
+      "origin": "classic",
+      "en": "Setting priorities will be a necessary part of the process",
+      "fa": "اولویت بندی گامی ناگزیر در این مسیر است"
+    },
+    {
+      "id": 206,
+      "origin": "classic",
+      "en": "Settle it soon",
+      "fa": "زودتر تکلیفش را روشن کن"
+    },
+    {
+      "id": 207,
+      "origin": "classic",
+      "en": "Shift your focus",
+      "fa": "زاویه نگاهت را عوض کن"
+    },
+    {
+      "id": 208,
+      "origin": "classic",
+      "en": "Should you not be outside playing?",
+      "fa": "آیا وقت آن نیست که کمی زیر آسمان نفس بکشی؟"
+    },
+    {
+      "id": 209,
+      "origin": "classic",
+      "en": "Show your appreciation",
+      "fa": "قدردانی خود را آشکار کن"
+    },
+    {
+      "id": 210,
+      "origin": "classic",
+      "en": "Sleep on it",
+      "fa": "شبی با آن بخواب و فردا تصمیم بگیر"
+    },
+    {
+      "id": 211,
+      "origin": "classic",
+      "en": "Speak up about it",
+      "fa": "سکوت را بشکن و درباره اش سخن بگو"
+    },
+    {
+      "id": 212,
+      "origin": "classic",
+      "en": "Startling events may occur as a result",
+      "fa": "شاید رخدادهایی شگفت انگیز در پی آن بیاید"
+    },
+    {
+      "id": 213,
+      "origin": "classic",
+      "en": "Take a chance",
+      "fa": "بختت را بیازمای"
+    },
+    {
+      "id": 214,
+      "origin": "classic",
+      "en": "Take a closer look",
+      "fa": "از نزدیک تر بنگر"
+    },
+    {
+      "id": 215,
+      "origin": "classic",
+      "en": "Take charge",
+      "fa": "هدایت کار را به دست بگیر"
+    },
+    {
+      "id": 216,
+      "origin": "classic",
+      "en": "Take it in stride",
+      "fa": "خونسرد باش و با آرامش از کنارش بگذر"
+    },
+    {
+      "id": 217,
+      "origin": "classic",
+      "en": "Take more time to decide",
+      "fa": "برای تصمیم گیری زمان بیشتری بگذار"
+    },
+    {
+      "id": 218,
+      "origin": "classic",
+      "en": "Take the lead",
+      "fa": "پیش قدم شو"
+    },
+    {
+      "id": 219,
+      "origin": "classic",
+      "en": "Take your time",
+      "fa": "عجله نکن زمان با توست"
+    },
+    {
+      "id": 220,
+      "origin": "classic",
+      "en": "Tell someone what it means to you",
+      "fa": "به کسی بگو این برایت چه معنایی دارد"
+    },
+    {
+      "id": 221,
+      "origin": "classic",
+      "en": "That would be a waste of money",
+      "fa": "این تنها هدر دادن سرمایه است"
+    },
+    {
+      "id": 222,
+      "origin": "classic",
+      "en": "That is out of your control",
+      "fa": "از دایره اختیار تو بیرون است"
+    },
+    {
+      "id": 223,
+      "origin": "classic",
+      "en": "The answer is in your backyard",
+      "fa": "پاسخ همین نزدیکی در کنار توست"
+    },
+    {
+      "id": 224,
+      "origin": "classic",
+      "en": "The answer may come to you in another language",
+      "fa": "شاید پاسخ به زبانی دیگر به تو برسد"
+    },
+    {
+      "id": 225,
+      "origin": "classic",
+      "en": "The best solution may be the obvious one",
+      "fa": "بهترین راه حل شاید همان پاسخ ساده و آشکار باشد"
+    },
+    {
+      "id": 226,
+      "origin": "classic",
+      "en": "The best solution may not be the obvious one",
+      "fa": "پاسخ درست شاید در پس ظاهری ساده پنهان نباشد"
+    },
+    {
+      "id": 227,
+      "origin": "classic",
+      "en": "The chance will not come again soon",
+      "fa": "این فرصت به زودی تکرار نمی شود"
+    },
+    {
+      "id": 228,
+      "origin": "classic",
+      "en": "The circumstances will change very quickly",
+      "fa": "شرایط خیلی زود دگرگون خواهد شد"
+    },
+    {
+      "id": 229,
+      "origin": "classic",
+      "en": "The outcome will be positive",
+      "fa": "سرانجام این راه روشن و مثبت است"
+    },
+    {
+      "id": 230,
+      "origin": "classic",
+      "en": "The situation is unclear",
+      "fa": "اوضاع هنوز در مه فرو رفته است"
+    },
+    {
+      "id": 231,
+      "origin": "classic",
+      "en": "There is a small price to pay",
+      "fa": "بهایی کوچک در انتظار است"
+    },
+    {
+      "id": 232,
+      "origin": "classic",
+      "en": "There is a substantial link to another situation",
+      "fa": "پیوندی ژرف با ماجرایی دیگر در جریان است"
+    },
+    {
+      "id": 233,
+      "origin": "classic",
+      "en": "There is good reason to be optimistic",
+      "fa": "دلیل خوبی برای خوش بینی هست"
+    },
+    {
+      "id": 234,
+      "origin": "classic",
+      "en": "There is more to know",
+      "fa": "هنوز چیزهای ناگفته بسیاری مانده است"
+    },
+    {
+      "id": 235,
+      "origin": "classic",
+      "en": "There is no guarantee",
+      "fa": "هیچ تضمینی در کار نیست"
+    },
+    {
+      "id": 236,
+      "origin": "classic",
+      "en": "There may be a struggle",
+      "fa": "شاید چالشی در پیش باشد"
+    },
+    {
+      "id": 237,
+      "origin": "classic",
+      "en": "There will be obstacles to overcome",
+      "fa": "موانعی هست که باید از آن ها بگذری"
+    },
+    {
+      "id": 238,
+      "origin": "classic",
+      "en": "This is a good time to make a new plan",
+      "fa": "زمان درستی برای ترسیم نقشه تازه است"
+    },
+    {
+      "id": 239,
+      "origin": "classic",
+      "en": "To ensure the best decision, be calm",
+      "fa": "برای بهترین انتخاب آرامش را برگزین"
+    },
+    {
+      "id": 240,
+      "origin": "classic",
+      "en": "Too much attention is on the details",
+      "fa": "نگاهت بیش از اندازه در ریزه کاری ها مانده است"
+    },
+    {
+      "id": 241,
+      "origin": "classic",
+      "en": "Trust your intuition",
+      "fa": "به شهود درونی ات اعتماد کن"
+    },
+    {
+      "id": 242,
+      "origin": "classic",
+      "en": "Trust your original thought",
+      "fa": "به نخستین الهامت باور داشته باش"
+    },
+    {
+      "id": 243,
+      "origin": "classic",
+      "en": "Try a more unlikely solution",
+      "fa": "راه حلی نامتعارف را امتحان کن"
+    },
+    {
+      "id": 244,
+      "origin": "classic",
+      "en": "Uncover more details",
+      "fa": "لایه های پنهان را بیشتر بکاو"
+    },
+    {
+      "id": 245,
+      "origin": "classic",
+      "en": "Unfavorable at this time",
+      "fa": "زمان کنونی چندان مساعد نیست"
+    },
+    {
+      "id": 246,
+      "origin": "classic",
+      "en": "Unquestionably",
+      "fa": "بی چون و چرا"
+    },
+    {
+      "id": 247,
+      "origin": "classic",
+      "en": "Upgrade in any way you can",
+      "fa": "به هر شکل ممکن سطح کار را بالا ببر"
+    },
+    {
+      "id": 248,
+      "origin": "classic",
+      "en": "Use your imagination",
+      "fa": "از نیروی خیال یاری بگیر"
+    },
+    {
+      "id": 249,
+      "origin": "classic",
+      "en": "Wait",
+      "fa": "صبر کن"
+    },
+    {
+      "id": 250,
+      "origin": "classic",
+      "en": "Wait for a better offer",
+      "fa": "چشم به راه پیشنهاد بهتری بمان"
+    },
+    {
+      "id": 251,
+      "origin": "classic",
+      "en": "Watch and see what happens",
+      "fa": "تنها تماشا کن و ببین چه می شود"
+    },
+    {
+      "id": 252,
+      "origin": "classic",
+      "en": "Watch your step as you go",
+      "fa": "در هر قدم مراقب جای پایت باش"
+    },
+    {
+      "id": 253,
+      "origin": "classic",
+      "en": "What do you want?",
+      "fa": "در حقیقت چه می خواهی؟"
+    },
+    {
+      "id": 254,
+      "origin": "classic",
+      "en": "Whatever you do, the results will be lasting",
+      "fa": "هر تصمیمی بگیری اثرش ماندگار خواهد بود"
+    },
+    {
+      "id": 255,
+      "origin": "classic",
+      "en": "Why is it important to you?",
+      "fa": "چرا این موضوع تا این حد برایت اهمیت دارد؟"
+    },
+    {
+      "id": 256,
+      "origin": "classic",
+      "en": "Would it be a pleasure?",
+      "fa": "آیا این کار برایت مایه شادی خواهد بود؟"
+    },
+    {
+      "id": 257,
+      "origin": "classic",
+      "en": "Yes",
+      "fa": "آری"
+    },
+    {
+      "id": 258,
+      "origin": "classic",
+      "en": "Yes, but do not force it",
+      "fa": "آری اما به زور پیش نبر"
+    },
+    {
+      "id": 259,
+      "origin": "classic",
+      "en": "You are favored",
+      "fa": "بخت و اقبال همراه توست"
+    },
+    {
+      "id": 260,
+      "origin": "classic",
+      "en": "You are sure to have support",
+      "fa": "بی تردید پشتیبانی خواهی شد"
+    },
+    {
+      "id": 261,
+      "origin": "classic",
+      "en": "You are too close to see",
+      "fa": "بیش از اندازه نزدیکی تا حقیقت را ببینی"
+    },
+    {
+      "id": 262,
+      "origin": "classic",
+      "en": "You can do this on your own",
+      "fa": "به تنهایی از عهده اش برمی آیی"
+    },
+    {
+      "id": 263,
+      "origin": "classic",
+      "en": "You could be disappointed",
+      "fa": "ممکن است ناامید شوی"
+    },
+    {
+      "id": 264,
+      "origin": "classic",
+      "en": "You could find yourself unable to compromise",
+      "fa": "شاید دریابی که نمی توانی کوتاه بیایی"
+    },
+    {
+      "id": 265,
+      "origin": "classic",
+      "en": "You deserve the best",
+      "fa": "شایسته بهترین ها هستی"
+    },
+    {
+      "id": 266,
+      "origin": "classic",
+      "en": "You do not really care",
+      "fa": "در اعماق قلبت برایت اهمیتی ندارد"
+    },
+    {
+      "id": 267,
+      "origin": "classic",
+      "en": "You have so much to offer",
+      "fa": "در وجودت گنجینه ای برای بخشیدن هست"
+    },
+    {
+      "id": 268,
+      "origin": "classic",
+      "en": "You know better now than ever before",
+      "fa": "اکنون بیش از هر زمان دیگری آگاهی"
+    },
+    {
+      "id": 269,
+      "origin": "classic",
+      "en": "You may be hanging on to an outdated ideal",
+      "fa": "شاید هنوز به آرزویی قدیمی چنگ زده باشی"
+    },
+    {
+      "id": 270,
+      "origin": "classic",
+      "en": "You may have opposition",
+      "fa": "ممکن است با مخالفت روبه رو شوی"
+    },
+    {
+      "id": 271,
+      "origin": "classic",
+      "en": "You may have to drop other things",
+      "fa": "شاید ناچار شوی چیزهای دیگر را کنار بگذاری"
+    },
+    {
+      "id": 272,
+      "origin": "classic",
+      "en": "You may regret it",
+      "fa": "ممکن است پشیمان شوی"
+    },
+    {
+      "id": 273,
+      "origin": "classic",
+      "en": "You must",
+      "fa": "باید این قدم را برداری"
+    },
+    {
+      "id": 274,
+      "origin": "classic",
+      "en": "You must act now",
+      "fa": "اکنون وقت عمل است"
+    },
+    {
+      "id": 275,
+      "origin": "classic",
+      "en": "You need more information",
+      "fa": "به نشانه ها و آگاهی بیشتری نیاز داری"
+    },
+    {
+      "id": 276,
+      "origin": "classic",
+      "en": "You will find out everything you need to know",
+      "fa": "هر چه باید بدانی آشکار خواهد شد"
+    },
+    {
+      "id": 277,
+      "origin": "classic",
+      "en": "You will have everything necessary for your success",
+      "fa": "تمام ابزار پیروزی در دستان توست"
+    },
+    {
+      "id": 278,
+      "origin": "classic",
+      "en": "You will need to accommodate",
+      "fa": "لازم است کمی همراهی و انعطاف نشان دهی"
+    },
+    {
+      "id": 279,
+      "origin": "classic",
+      "en": "You will not be disappointed",
+      "fa": "ناامید نخواهی شد"
+    },
+    {
+      "id": 280,
+      "origin": "classic",
+      "en": "You will be happy you did",
+      "fa": "از انجام دادنش شادمان خواهی شد"
+    },
+    {
+      "id": 281,
+      "origin": "classic",
+      "en": "You will get the final word",
+      "fa": "واپسین سخن از آن تو خواهد بود"
+    },
+    {
+      "id": 282,
+      "origin": "classic",
+      "en": "You will get what you settle for",
+      "fa": "همان قدر که می پذیری نصیبت می شود"
+    },
+    {
+      "id": 283,
+      "origin": "classic",
+      "en": "You will have the enthusiasm you need",
+      "fa": "شور و انگیزه لازم در وجودت می جوشد"
+    },
+    {
+      "id": 284,
+      "origin": "classic",
+      "en": "You will have the strength you need",
+      "fa": "نیروی مورد نیازت در تو بیدار خواهد شد"
+    },
+    {
+      "id": 285,
+      "origin": "classic",
+      "en": "You will have to compromise",
+      "fa": "باید کمی سازش کنی"
+    },
+    {
+      "id": 286,
+      "origin": "classic",
+      "en": "You will have to make it up as you go",
+      "fa": "باید مسیر را در حین حرکت خلق کنی"
+    },
+    {
+      "id": 287,
+      "origin": "classic",
+      "en": "You will need to consider other ways",
+      "fa": "باید راه های دیگر را نیز بیازمایی"
+    },
+    {
+      "id": 288,
+      "origin": "classic",
+      "en": "You will need to take the initiative",
+      "fa": "باید خودت آغازگر باشی"
+    },
+    {
+      "id": 289,
+      "origin": "classic",
+      "en": "You will overcome any obstacles",
+      "fa": "بر همه موانع پیروز خواهی شد"
+    },
+    {
+      "id": 290,
+      "origin": "classic",
+      "en": "You will regret it",
+      "fa": "از آن پشیمان خواهی شد"
+    },
+    {
+      "id": 291,
+      "origin": "classic",
+      "en": "Your actions will improve things",
+      "fa": "کردار تو اوضاع را بهتر خواهد کرد"
+    },
+    {
+      "id": 292,
+      "origin": "classic",
+      "en": "Your heart is not in it",
+      "fa": "دلت با این راه نیست"
+    },
+    {
+      "id": 293,
+      "origin": "original",
+      "en": "Follow the quietest star in the room",
+      "fa": "آرام ترین ستاره اتاق را دنبال کن"
+    },
+    {
+      "id": 294,
+      "origin": "original",
+      "en": "The silence after your question already answered",
+      "fa": "سکوت پس از پرسشت خود پاسخ بود"
+    },
+    {
+      "id": 295,
+      "origin": "original",
+      "en": "Let the tide turn once more before you jump",
+      "fa": "بگذار جزر و مد یک بار دیگر برگردد پیش از آن که بپری"
+    },
+    {
+      "id": 296,
+      "origin": "original",
+      "en": "A locked door is not always a warning",
+      "fa": "هر در بسته ای نشانه هشدار نیست"
+    },
+    {
+      "id": 297,
+      "origin": "original",
+      "en": "The shadow you fear is only half your height",
+      "fa": "سایه ای که از آن می ترسی نیمی از قامت توست"
+    },
+    {
+      "id": 298,
+      "origin": "original",
+      "en": "Ask again when the sky loses its color",
+      "fa": "دوباره بپرس آنگاه که آسمان رنگ می بازد"
+    },
+    {
+      "id": 299,
+      "origin": "original",
+      "en": "Trust the stranger carrying something fragile",
+      "fa": "به رهگذری که چیز شکننده ای در دست دارد اعتماد کن"
+    },
+    {
+      "id": 300,
+      "origin": "original",
+      "en": "What feels like a detour is the actual road",
+      "fa": "آنچه بیراهه می نماید همان راه اصلی است"
+    },
+    {
+      "id": 301,
+      "origin": "original",
+      "en": "Leave the lamp lit a little longer tonight",
+      "fa": "امشب چراغ را کمی دیرتر خاموش کن"
+    },
+    {
+      "id": 302,
+      "origin": "original",
+      "en": "Two small steps beat one dramatic leap",
+      "fa": "دو گام کوچک از یک جهش بزرگ برتر است"
+    },
+    {
+      "id": 303,
+      "origin": "original",
+      "en": "You are mistaking fog for a wall",
+      "fa": "مه را با دیوار اشتباه گرفته ای"
+    },
+    {
+      "id": 304,
+      "origin": "original",
+      "en": "Keep the promise nobody saw you make",
+      "fa": "به عهدی که کسی ندیده وفادار بمان"
+    },
+    {
+      "id": 305,
+      "origin": "original",
+      "en": "The answer tastes like cedar and rain",
+      "fa": "پاسخ بوی باران و چوب سرو دارد"
+    },
+    {
+      "id": 306,
+      "origin": "original",
+      "en": "Do not trade your peace for a loud applause",
+      "fa": "آرامشت را با تشویق پرسر و صدا معاوضه نکن"
+    },
+    {
+      "id": 307,
+      "origin": "original",
+      "en": "Something old is politely asking to leave",
+      "fa": "چیزی کهنه با ادب اجازه رفتن می خواهد"
+    },
+    {
+      "id": 308,
+      "origin": "original",
+      "en": "Count the echoes before you choose a voice",
+      "fa": "پیش از انتخاب صدا پژواک ها را بشمار"
+    },
+    {
+      "id": 309,
+      "origin": "original",
+      "en": "Not every spark wants to become a fire",
+      "fa": "هر جرقه ای نمی خواهد آتش شود"
+    },
+    {
+      "id": 310,
+      "origin": "original",
+      "en": "Look where the cat paused before moving on",
+      "fa": "به جایی بنگر که گربه پیش از رفتن درنگ کرد"
+    },
+    {
+      "id": 311,
+      "origin": "original",
+      "en": "A silver thread still connects what broke",
+      "fa": "نخی نقره ای هنوز شکسته ها را به هم پیوند می دهد"
+    },
+    {
+      "id": 312,
+      "origin": "original",
+      "en": "Say yes to the smaller mystery first",
+      "fa": "نخست به راز کوچک تر بله بگو"
+    },
+    {
+      "id": 313,
+      "origin": "original",
+      "en": "Wait until the tea cools before speaking",
+      "fa": "بگذار چای خنک شود سپس سخن بگو"
+    },
+    {
+      "id": 314,
+      "origin": "original",
+      "en": "The night favors honest whispers",
+      "fa": "شب با نجواهای صادقانه همدل است"
+    },
+    {
+      "id": 315,
+      "origin": "original",
+      "en": "You already outgrew that cage",
+      "fa": "تو خیلی وقت پیش از این قفس بزرگ تر شده ای"
+    },
+    {
+      "id": 316,
+      "origin": "original",
+      "en": "Change the question and the lock opens",
+      "fa": "پرسش را عوض کن تا قفل بگشاید"
+    },
+    {
+      "id": 317,
+      "origin": "original",
+      "en": "An empty page is quietly cheering for you",
+      "fa": "برگی سفید در سکوت تو را تشویق می کند"
+    },
+    {
+      "id": 318,
+      "origin": "original",
+      "en": "Stop rehearsing a storm that may never arrive",
+      "fa": "تمرین برای توفانی را بس کن که شاید هرگز نیاید"
+    },
+    {
+      "id": 319,
+      "origin": "original",
+      "en": "Let curiosity outrun pride this time",
+      "fa": "این بار بگذار کنجکاوی از غرور پیشی بگیرد"
+    },
+    {
+      "id": 320,
+      "origin": "original",
+      "en": "Borrow patience from the slow moon",
+      "fa": "از ماه آرام کمی شکیبایی قرض بگیر"
+    },
+    {
+      "id": 321,
+      "origin": "original",
+      "en": "What glows in the dark rarely glows at noon",
+      "fa": "آنچه در شب می درخشد در نیمروز پیدا نیست"
+    },
+    {
+      "id": 322,
+      "origin": "original",
+      "en": "The compass spins when you hold it too tight",
+      "fa": "قطب نما وقتی محکم بگیریش سرگردان می شود"
+    },
+    {
+      "id": 323,
+      "origin": "original",
+      "en": "Your softness is not a flaw",
+      "fa": "نرمی دلت نقطه ضعف نیست"
+    },
+    {
+      "id": 324,
+      "origin": "original",
+      "en": "Burn the map and listen to the footsteps",
+      "fa": "نقشه را بسوزان و به صدای قدم ها گوش بسپار"
+    },
+    {
+      "id": 325,
+      "origin": "original",
+      "en": "A quiet yes is still a yes",
+      "fa": "یک آری آرام هنوز آری است"
+    },
+    {
+      "id": 326,
+      "origin": "original",
+      "en": "You are closer to dawn than to dusk",
+      "fa": "به سپیده دم نزدیک تری تا به غروب"
+    },
+    {
+      "id": 327,
+      "origin": "original",
+      "en": "Keep one window open for unlikely luck",
+      "fa": "یک پنجره برای بخت نامحتمل باز بگذار"
+    },
+    {
+      "id": 328,
+      "origin": "original",
+      "en": "Not today, yet not never",
+      "fa": "امروز نه اما هرگز هم نه"
+    },
+    {
+      "id": 329,
+      "origin": "original",
+      "en": "The wind carries the apology you never sent",
+      "fa": "باد پوزشی را که نفرستادی با خود می برد"
+    },
+    {
+      "id": 330,
+      "origin": "original",
+      "en": "Let the glass settle before you drink",
+      "fa": "بگذار غبار در لیوان بنشیند سپس بنوش"
+    },
+    {
+      "id": 331,
+      "origin": "original",
+      "en": "Turn down the noise and raise your courage",
+      "fa": "هیاهو را کم کن و جراتت را بالا ببر"
+    },
+    {
+      "id": 332,
+      "origin": "original",
+      "en": "The key was tucked inside the second pocket",
+      "fa": "کلید در جیب دوم پنهان شده بود"
+    },
+    {
+      "id": 333,
+      "origin": "original",
+      "en": "Begin badly; elegance arrives later",
+      "fa": "ساده آغاز کن زیبایی در راه است"
+    },
+    {
+      "id": 334,
+      "origin": "original",
+      "en": "Leave room for a miracle wearing ordinary clothes",
+      "fa": "جا برای معجزه ای با لباس ساده باقی بگذار"
+    },
+    {
+      "id": 335,
+      "origin": "original",
+      "en": "Some bridges ask to be crossed without looking back",
+      "fa": "برخی پل ها را باید بدون نگاه به پشت پیمود"
+    },
+    {
+      "id": 336,
+      "origin": "original",
+      "en": "Your future self is smiling at this hesitation",
+      "fa": "خود آینده ات به این تردید لبخند می زند"
+    },
+    {
+      "id": 337,
+      "origin": "original",
+      "en": "Offer kindness without keeping a ledger",
+      "fa": "مهربانی کن بی آن که حساب و کتاب بگیری"
+    },
+    {
+      "id": 338,
+      "origin": "original",
+      "en": "Stop watering stones and plant in warm soil",
+      "fa": "آب دادن به سنگ را رها کن و در خاک گرم بکار"
+    },
+    {
+      "id": 339,
+      "origin": "original",
+      "en": "A crooked path often sees the finest view",
+      "fa": "راه پرپیچ و خم اغلب زیباترین چشم انداز را دارد"
+    },
+    {
+      "id": 340,
+      "origin": "original",
+      "en": "Do not wake a sleeping argument",
+      "fa": "جدال خفته را بیدار نکن"
+    },
+    {
+      "id": 341,
+      "origin": "original",
+      "en": "The ink is wet; wait before folding the letter",
+      "fa": "جوهر هنوز خیس است پیش از تا کردن نامه صبر کن"
+    },
+    {
+      "id": 342,
+      "origin": "original",
+      "en": "Trust the timing of late blossoms",
+      "fa": "به زمان شکفتن شکوفه های دیررس اعتماد کن"
+    },
+    {
+      "id": 343,
+      "origin": "original",
+      "en": "Hold the moment lightly or it slips away",
+      "fa": "لحظه را نرم بگیر تا از دستت نلغزد"
+    },
+    {
+      "id": 344,
+      "origin": "original",
+      "en": "Choose the door that smells like fresh air",
+      "fa": "دری را بگشا که بوی هوای تازه می دهد"
+    },
+    {
+      "id": 345,
+      "origin": "original",
+      "en": "The oracle nods, though slowly",
+      "fa": "اوراکل با آرامش سر تکان می دهد"
+    },
+    {
+      "id": 346,
+      "origin": "original",
+      "en": "Look for humor tucked inside the knot",
+      "fa": "در دل این گره کمی طنز پنهان شده است"
+    },
+    {
+      "id": 347,
+      "origin": "original",
+      "en": "Silence is a valid sentence",
+      "fa": "سکوت هم جمله ای کامل است"
+    },
+    {
+      "id": 348,
+      "origin": "original",
+      "en": "Let your hands learn before your mind agrees",
+      "fa": "بگذار دستانت بیاموزند پیش از آن که ذهنت راضی شود"
+    },
+    {
+      "id": 349,
+      "origin": "original",
+      "en": "You are asking a river to stand still",
+      "fa": "از رودخانه می خواهی آرام بایستد"
+    },
+    {
+      "id": 350,
+      "origin": "original",
+      "en": "Walk three blocks without a destination",
+      "fa": "سه کوچه بی مقصد قدم بزن"
+    },
+    {
+      "id": 351,
+      "origin": "original",
+      "en": "Forgive the version of you who did not know better",
+      "fa": "آن نسخه از خودت را که نمی دانست ببخش"
+    },
+    {
+      "id": 352,
+      "origin": "original",
+      "en": "The curtain trembles; act two is near",
+      "fa": "پرده می لرزد پرده دوم نزدیک است"
+    },
+    {
+      "id": 353,
+      "origin": "original",
+      "en": "Collect evidence of grace instead of fear",
+      "fa": "به جای نشانه ترس نشانه های لطف را گرد آور"
+    },
+    {
+      "id": 354,
+      "origin": "original",
+      "en": "Speak softly to the person in the mirror",
+      "fa": "با کسی که در آینه است آرام حرف بزن"
+    },
+    {
+      "id": 355,
+      "origin": "original",
+      "en": "The ember waits beneath gray ash",
+      "fa": "اخگر هنوز زیر خاکستر بیدار است"
+    },
+    {
+      "id": 356,
+      "origin": "original",
+      "en": "Better a gentle truth than a velvet lie",
+      "fa": "حقیقتی نرم از دروغی مخملی بهتر است"
+    },
+    {
+      "id": 357,
+      "origin": "original",
+      "en": "Take the seat facing the window",
+      "fa": "روی صندلی رو به پنجره بنشین"
+    },
+    {
+      "id": 358,
+      "origin": "original",
+      "en": "A second glance will change the verdict",
+      "fa": "نگاه دوم داوری را دگرگون می کند"
+    },
+    {
+      "id": 359,
+      "origin": "original",
+      "en": "Protect your wonder like a rare coin",
+      "fa": "شگفتی دلت را چون سکه ای نایاب حفظ کن"
+    },
+    {
+      "id": 360,
+      "origin": "original",
+      "en": "Let go of the applause from an empty hall",
+      "fa": "دست از انتظار تشویق سالن خالی بردار"
+    },
+    {
+      "id": 361,
+      "origin": "original",
+      "en": "You cannot rush the tide by shouting at the moon",
+      "fa": "با فریاد بر سر ماه دریا زودتر بالا نمی آید"
+    },
+    {
+      "id": 362,
+      "origin": "original",
+      "en": "Try knocking instead of waiting to be noticed",
+      "fa": "به جای چشم به راهی در بزن"
+    },
+    {
+      "id": 363,
+      "origin": "original",
+      "en": "The violet hour holds your clue",
+      "fa": "ساعت بنفش غروب سرنخت را در بر دارد"
+    },
+    {
+      "id": 364,
+      "origin": "original",
+      "en": "Trade perfection for pulse",
+      "fa": "کمال گرایی را با تپش زندگی عوض کن"
+    },
+    {
+      "id": 365,
+      "origin": "original",
+      "en": "Watch who lingers when the lights dim",
+      "fa": "ببین وقتی نورها کم می شوند چه کسی می ماند"
+    },
+    {
+      "id": 366,
+      "origin": "original",
+      "en": "Give your worry a curfew tonight",
+      "fa": "امشب برای نگرانی ات ساعت خاموشی بگذار"
+    },
+    {
+      "id": 367,
+      "origin": "original",
+      "en": "A single candle rearranges an entire cave",
+      "fa": "یک شمع همه چهره غار را دگرگون می کند"
+    },
+    {
+      "id": 368,
+      "origin": "original",
+      "en": "Stop editing a story that is still unfolding",
+      "fa": "داستانی را که هنوز نوشته می شود ویرایش نکن"
+    },
+    {
+      "id": 369,
+      "origin": "original",
+      "en": "Cross the line you drew out of habit",
+      "fa": "از خطی که از سر عادت کشیده ای عبور کن"
+    },
+    {
+      "id": 370,
+      "origin": "original",
+      "en": "The orchard remembers every season of rain",
+      "fa": "باغ همه فصل های باران را به یاد دارد"
+    },
+    {
+      "id": 371,
+      "origin": "original",
+      "en": "Be harder to shake than your doubts",
+      "fa": "از تردیدهایت استوارتر باش"
+    },
+    {
+      "id": 372,
+      "origin": "original",
+      "en": "Write the brave line first",
+      "fa": "نخست جمله شجاعانه را بنویس"
+    },
+    {
+      "id": 373,
+      "origin": "original",
+      "en": "Not every cloud brings thunder",
+      "fa": "هر ابری رعد و برق با خود نمی آورد"
+    },
+    {
+      "id": 374,
+      "origin": "original",
+      "en": "Return the borrowed worry to tomorrow",
+      "fa": "نگرانی قرض گرفته را به فردا پس بده"
+    },
+    {
+      "id": 375,
+      "origin": "original",
+      "en": "The pattern completes itself one turn later",
+      "fa": "نقش یک چرخش دیرتر کامل می شود"
+    },
+    {
+      "id": 376,
+      "origin": "original",
+      "en": "Follow the warmth, not the noise",
+      "fa": "گرما را دنبال کن نه صدا را"
+    },
+    {
+      "id": 377,
+      "origin": "original",
+      "en": "Your instinct whispered first; listen second",
+      "fa": "نخست غریزه ات نجوا کرد این بار بشنوش"
+    },
+    {
+      "id": 378,
+      "origin": "original",
+      "en": "Empty the cup before asking for tea",
+      "fa": "پیش از خواستن چای فنجان را خالی کن"
+    },
+    {
+      "id": 379,
+      "origin": "original",
+      "en": "Keep the lantern low until dawn",
+      "fa": "فانوس را تا سپیده آرام نگه دار"
+    },
+    {
+      "id": 380,
+      "origin": "original",
+      "en": "A detour painted in purple still leads home",
+      "fa": "راه فرعی به رنگ بنفش هم به خانه می رسد"
+    },
+    {
+      "id": 381,
+      "origin": "original",
+      "en": "Measure growth by calm, not speed",
+      "fa": "رشد را با آرامش بسنج نه با سرعت"
+    },
+    {
+      "id": 382,
+      "origin": "original",
+      "en": "What you seek is currently learning your name",
+      "fa": "آنچه می جویی هم اکنون نام تو را می آموزد"
+    },
+    {
+      "id": 383,
+      "origin": "original",
+      "en": "Save one secret for your future self",
+      "fa": "یک راز را برای خود آینده ات کنار بگذار"
+    },
+    {
+      "id": 384,
+      "origin": "original",
+      "en": "Even broken clocks know how to shine twice",
+      "fa": "ساعت شکسته هم دو بار در روز درست می گوید"
+    },
+    {
+      "id": 385,
+      "origin": "original",
+      "en": "Let go of winning the wrong race",
+      "fa": "دست از برنده شدن در مسابقه اشتباه بردار"
+    },
+    {
+      "id": 386,
+      "origin": "original",
+      "en": "A whisper carries farther in velvet dark",
+      "fa": "نجوا در تاریکی مخملی دورتر می رود"
+    },
+    {
+      "id": 387,
+      "origin": "original",
+      "en": "Trust the stillness between two heartbeats",
+      "fa": "به سکون میان دو ضربان قلب اعتماد کن"
+    },
+    {
+      "id": 388,
+      "origin": "original",
+      "en": "Answer the kindness you almost ignored",
+      "fa": "پاسخ مهربانی ای را که نزدیک بود نادیده بگیری بده"
+    },
+    {
+      "id": 389,
+      "origin": "original",
+      "en": "You are standing inside the wish of someone else",
+      "fa": "تو در دل آرزوی کسی دیگر ایستاده ای"
+    },
+    {
+      "id": 390,
+      "origin": "original",
+      "en": "Step lightly; new ice is singing",
+      "fa": "آرام قدم بزن یخ تازه آواز می خواند"
+    },
+    {
+      "id": 391,
+      "origin": "original",
+      "en": "Unfold the note before throwing it away",
+      "fa": "پیش از دور انداختن یادداشت آن را بگشا"
+    },
+    {
+      "id": 392,
+      "origin": "original",
+      "en": "Dare to leave the ending unscripted",
+      "fa": "جرات کن پایان را نانوشته بگذاری"
+    },
+    {
+      "id": 393,
+      "origin": "original",
+      "en": "The starlight you see already traveled ages to meet you",
+      "fa": "نور ستاره ای که می بینی قرن ها برای دیدارت سفر کرده"
+    },
+    {
+      "id": 394,
+      "origin": "original",
+      "en": "Rest is not retreat",
+      "fa": "استراحت عقب نشینی نیست"
+    },
+    {
+      "id": 395,
+      "origin": "original",
+      "en": "Say what you mean without sharp edges",
+      "fa": "حقیقتت را بی تیزی لبه ها بر زبان آر"
+    },
+    {
+      "id": 396,
+      "origin": "original",
+      "en": "A gentle no creates space for a radiant yes",
+      "fa": "یک نه آرام جا برای یک آری درخشان باز می کند"
+    },
+    {
+      "id": 397,
+      "origin": "original",
+      "en": "Leave the heavy coat on the chair",
+      "fa": "پالتوی سنگین را روی صندلی جا بگذار"
+    },
+    {
+      "id": 398,
+      "origin": "original",
+      "en": "Your eyes adjusted to the dark; now move",
+      "fa": "چشمت به تاریکی عادت کرده است اکنون حرکت کن"
+    },
+    {
+      "id": 399,
+      "origin": "original",
+      "en": "Check the tide charts of your own heart",
+      "fa": "نخست جذر و مد قلب خودت را بخوان"
+    },
+    {
+      "id": 400,
+      "origin": "original",
+      "en": "The second door is quieter and truer",
+      "fa": "در دوم آرام تر و راستین تر است"
+    },
+    {
+      "id": 401,
+      "origin": "original",
+      "en": "Look up; you have been studying footprints too long",
+      "fa": "سر بردار بیش از حد به جای پاها خیره شده ای"
+    },
+    {
+      "id": 402,
+      "origin": "original",
+      "en": "Keep faith with the spark that started this",
+      "fa": "با جرقه آغازین این راه وفادار بمان"
+    },
+    {
+      "id": 403,
+      "origin": "original",
+      "en": "Do not chase a reflection across rippling water",
+      "fa": "انعکاس ماه را در آب مواج دنبال نکن"
+    },
+    {
+      "id": 404,
+      "origin": "original",
+      "en": "Build a shelf for joy before waiting for it",
+      "fa": "پیش از انتظار طاقچه ای برای شادی بساز"
+    },
+    {
+      "id": 405,
+      "origin": "original",
+      "en": "The mirror bends when you look too anxiously",
+      "fa": "وقتی مضطرب می نگری آینه کج نشان می دهد"
+    },
+    {
+      "id": 406,
+      "origin": "original",
+      "en": "Let morning rewrite the verdict of midnight",
+      "fa": "بگذار صبح داوری نیمه شب را بازنویسی کند"
+    },
+    {
+      "id": 407,
+      "origin": "original",
+      "en": "You are owed an apology you must give yourself",
+      "fa": "عذرخواهی ای به خودت بدهکاری"
+    },
+    {
+      "id": 408,
+      "origin": "original",
+      "en": "Follow the scent of rain after dust",
+      "fa": "بوی باران پس از گرد و غبار را دنبال کن"
+    },
+    {
+      "id": 409,
+      "origin": "original",
+      "en": "Slow breath, sharp eye, open door",
+      "fa": "نفس آرام نگاه تیز در گشوده"
+    },
+    {
+      "id": 410,
+      "origin": "original",
+      "en": "Something subtle is working in your favor",
+      "fa": "چیزی ظریف و خاموش به سود تو در جریان است"
+    },
+    {
+      "id": 411,
+      "origin": "original",
+      "en": "Stop bargaining with a closed chapter",
+      "fa": "با فصلی که بسته شده چانه نزن"
+    },
+    {
+      "id": 412,
+      "origin": "original",
+      "en": "Wear your courage loosely like silk",
+      "fa": "شجاعت را سبک چون ابریشم بر دوش بگذار"
+    },
+    {
+      "id": 413,
+      "origin": "original",
+      "en": "Find the quiet ally sitting across from you",
+      "fa": "همراه خاموشی را که روبه رویت نشسته دریاب"
+    },
+    {
+      "id": 414,
+      "origin": "original",
+      "en": "Make room for the unexpected visitor",
+      "fa": "برای مهمان ناخوانده جا باز کن"
+    },
+    {
+      "id": 415,
+      "origin": "original",
+      "en": "A small ritual can mend a scattered week",
+      "fa": "آیینی کوچک هفته ای آشفته را ترمیم می کند"
+    },
+    {
+      "id": 416,
+      "origin": "original",
+      "en": "Do not mistake distance for loss",
+      "fa": "فاصله را با از دست دادن اشتباه نگیر"
+    },
+    {
+      "id": 417,
+      "origin": "original",
+      "en": "The owl knows more than the rooster here",
+      "fa": "در اینجا جغد آگاه تر از خروس است"
+    },
+    {
+      "id": 418,
+      "origin": "original",
+      "en": "Turn your stubbornness into devotion",
+      "fa": "لجاجتت را به پایبندی و عشق تبدیل کن"
+    },
+    {
+      "id": 419,
+      "origin": "original",
+      "en": "Notice what makes your shoulders drop",
+      "fa": "ببین چه چیز شانه هایت را آرام پایین می آورد"
+    },
+    {
+      "id": 420,
+      "origin": "original",
+      "en": "The answer arrives right after you stop gripping",
+      "fa": "پاسخ درست وقتی می رسد که دست از چنگ زدن برداری"
+    },
+    {
+      "id": 421,
+      "origin": "original",
+      "en": "Count your victories in calm breaths",
+      "fa": "پیروزی هایت را با نفس های آرام بشمار"
+    },
+    {
+      "id": 422,
+      "origin": "original",
+      "en": "Let music carry the weight tonight",
+      "fa": "بگذار امشب موسیقی سنگینی را بر دوش بکشد"
+    },
+    {
+      "id": 423,
+      "origin": "original",
+      "en": "Choose mystery over false certainty",
+      "fa": "راز را بر قطعیت دروغین ترجیح بده"
+    },
+    {
+      "id": 424,
+      "origin": "original",
+      "en": "You are taller than this afternoon",
+      "fa": "قامتت از سایه این بعدازظهر بلندتر است"
+    },
+    {
+      "id": 425,
+      "origin": "original",
+      "en": "Put the rumor down and pick up the fact",
+      "fa": "شایعه را زمین بگذار و حقیقت را بردار"
+    },
+    {
+      "id": 426,
+      "origin": "original",
+      "en": "A new constellation is quietly taking shape",
+      "fa": "صورت فلکی تازه ای آرام آرام شکل می گیرد"
+    },
+    {
+      "id": 427,
+      "origin": "original",
+      "en": "Share half the map, keep the compass",
+      "fa": "نیمی از نقشه را بخش کن قطب نما را نگه دار"
+    },
+    {
+      "id": 428,
+      "origin": "original",
+      "en": "Nothing blooms by being tugged upward",
+      "fa": "هیچ گلی با کشیده شدن از خاک نمی شکفد"
+    },
+    {
+      "id": 429,
+      "origin": "original",
+      "en": "Stay awake for the second chorus",
+      "fa": "برای همخوانی دوم بیدار بمان"
+    },
+    {
+      "id": 430,
+      "origin": "original",
+      "en": "Speak to the fear as you would to a lost child",
+      "fa": "با ترست همچون کودکی گم شده سخن بگو"
+    },
+    {
+      "id": 431,
+      "origin": "original",
+      "en": "Let the night sweep the floor clean",
+      "fa": "بگذار شب خانه ذهنت را جارو بزند"
+    },
+    {
+      "id": 432,
+      "origin": "original",
+      "en": "One honest sentence beats ten clever excuses",
+      "fa": "یک جمله راست از ده بهانه زیرکانه برتر است"
+    },
+    {
+      "id": 433,
+      "origin": "original",
+      "en": "The pearl grows slowly around the grit",
+      "fa": "مروارید آرام گرداگرد دانه شن می روید"
+    },
+    {
+      "id": 434,
+      "origin": "original",
+      "en": "Accept the gift wrapped in plain paper",
+      "fa": "هدیه ای را که در کاغذ ساده پیچیده شده بپذیر"
+    },
+    {
+      "id": 435,
+      "origin": "original",
+      "en": "Do not knock down the fence until you know why it stood",
+      "fa": "پرچین را پیش از دانستن دلیلش فرو نریز"
+    },
+    {
+      "id": 436,
+      "origin": "original",
+      "en": "The echo sounds gentler than the shout",
+      "fa": "پژواک نرم تر از فریاد به گوش می رسد"
+    },
+    {
+      "id": 437,
+      "origin": "original",
+      "en": "Carry lightness into the serious room",
+      "fa": "سبکی را با خود به اتاق جدی ببر"
+    },
+    {
+      "id": 438,
+      "origin": "original",
+      "en": "Look for the hinge, not the hammer",
+      "fa": "به جای چکش دنبال لولای در بگرد"
+    },
+    {
+      "id": 439,
+      "origin": "original",
+      "en": "A brave pause changes everything",
+      "fa": "یک مکث شجاعانه همه چیز را دگرگون می کند"
+    },
+    {
+      "id": 440,
+      "origin": "original",
+      "en": "Listen to what stays unspoken at the table",
+      "fa": "به آنچه بر سر میز گفته نمی شود گوش بسپار"
+    },
+    {
+      "id": 441,
+      "origin": "original",
+      "en": "Leave the heavy stones along the shore",
+      "fa": "سنگ های سنگین را در ساحل جا بگذار"
+    },
+    {
+      "id": 442,
+      "origin": "original",
+      "en": "You are allowed to rewrite your preference",
+      "fa": "اجازه داری سلیقه و انتخابت را دوباره بنویسی"
+    },
+    {
+      "id": 443,
+      "origin": "original",
+      "en": "Follow curiosity down one alley, not ten",
+      "fa": "کنجکاوی را در یک کوچه دنبال کن نه در ده کوچه"
+    },
+    {
+      "id": 444,
+      "origin": "original",
+      "en": "The velvet sky does not rush its stars",
+      "fa": "آسمان مخملی ستاره هایش را شتاب زده نمی کارد"
+    },
+    {
+      "id": 445,
+      "origin": "original",
+      "en": "Remember how gracefully you survived the last bend",
+      "fa": "به یاد آور چه باوقار از پیچ قبلی گذشتی"
+    },
+    {
+      "id": 446,
+      "origin": "original",
+      "en": "Pour less into expectations and more into craft",
+      "fa": "کمتر در انتظار بریز و بیشتر در آفرینش"
+    },
+    {
+      "id": 447,
+      "origin": "original",
+      "en": "An unhurried heart hears the real melody",
+      "fa": "دل بی شتاب نغمه اصلی را می شنود"
+    },
+    {
+      "id": 448,
+      "origin": "original",
+      "en": "Keep your shadow behind you; walk toward the lamp",
+      "fa": "سایه را پشت سر بگذار و به سوی چراغ قدم بردار"
+    },
+    {
+      "id": 449,
+      "origin": "original",
+      "en": "Yes, if you guard your energy",
+      "fa": "آری اگر از توانت پاسداری کنی"
+    },
+    {
+      "id": 450,
+      "origin": "original",
+      "en": "No, until the dust settles",
+      "fa": "نه تا زمانی که گرد و خاک فرو بنشیند"
+    },
+    {
+      "id": 451,
+      "origin": "original",
+      "en": "Perhaps, when you stop explaining yourself",
+      "fa": "شاید آنگاه که دست از توجیه خود برداری"
+    },
+    {
+      "id": 452,
+      "origin": "original",
+      "en": "Open the letter you kept sealed in memory",
+      "fa": "نامه ای را که در یادت مهر و موم کرده بودی بگشا"
+    },
+    {
+      "id": 453,
+      "origin": "original",
+      "en": "The lantern works better outside the fog",
+      "fa": "فانوس بیرون از مه روشن تر می تابد"
+    },
+    {
+      "id": 454,
+      "origin": "original",
+      "en": "Let silence polish your next move",
+      "fa": "بگذار سکوت حرکت بعدی تو را صیقل دهد"
+    },
+    {
+      "id": 455,
+      "origin": "original",
+      "en": "Ask for clarity instead of reassurance",
+      "fa": "به جای دلگرمی شفافیت بخواه"
+    },
+    {
+      "id": 456,
+      "origin": "original",
+      "en": "You are not behind; you are on a curved orbit",
+      "fa": "عقب نیستی تو روی مداری منحنی حرکت می کنی"
+    },
+    {
+      "id": 457,
+      "origin": "original",
+      "en": "Trade one habit of doubt for one act of care",
+      "fa": "یک عادت تردید را با یک کار مهربانانه عوض کن"
+    },
+    {
+      "id": 458,
+      "origin": "original",
+      "en": "The tide will lift what belongs afloat",
+      "fa": "دریا هر چه سهم موج است بالا می کشد"
+    },
+    {
+      "id": 459,
+      "origin": "original",
+      "en": "Check your footing before admiring the cliff",
+      "fa": "پیش از ستایش صخره جای پایت را بیازما"
+    },
+    {
+      "id": 460,
+      "origin": "original",
+      "en": "A kind word tonight travels farther than you know",
+      "fa": "واژه ای مهربان امشب بسیار دورتر از گمان تو می رود"
+    },
+    {
+      "id": 461,
+      "origin": "original",
+      "en": "Honor the ending so the beginning can breathe",
+      "fa": "پایان را گرامی بدار تا آغاز نفس بکشد"
+    },
+    {
+      "id": 462,
+      "origin": "original",
+      "en": "Keep one foot in wonder and one on the ground",
+      "fa": "یک پا در شگفتی و یک پا بر زمین بگذار"
+    },
+    {
+      "id": 463,
+      "origin": "original",
+      "en": "Do not lend your crown to a passing mood",
+      "fa": "تاج خود را به حال و هوایی گذرا نسپار"
+    },
+    {
+      "id": 464,
+      "origin": "original",
+      "en": "The secret ingredient is unforced patience",
+      "fa": "راز اصلی صبری است که بدون فشار بیاید"
+    },
+    {
+      "id": 465,
+      "origin": "original",
+      "en": "Follow the thread even when it dims",
+      "fa": "نخ را دنبال کن حتی وقتی کم سو می شود"
+    },
+    {
+      "id": 466,
+      "origin": "original",
+      "en": "What felt impossible last winter is thawing now",
+      "fa": "آنچه زمستان پیش ناممکن بود اکنون آب می شود"
+    },
+    {
+      "id": 467,
+      "origin": "original",
+      "en": "Give the new seed time below the dark soil",
+      "fa": "به دانه تازه در تاریکی خاک فرصت بده"
+    },
+    {
+      "id": 468,
+      "origin": "original",
+      "en": "Stop checking the sky every minute",
+      "fa": "هر لحظه به آسمان خیره نشو"
+    },
+    {
+      "id": 469,
+      "origin": "original",
+      "en": "Invite laughter into the plan",
+      "fa": "خنده را هم به این نقشه دعوت کن"
+    },
+    {
+      "id": 470,
+      "origin": "original",
+      "en": "The calmest voice in the room holds the anchor",
+      "fa": "آرام ترین صدا در اتاق لنگر را در دست دارد"
+    },
+    {
+      "id": 471,
+      "origin": "original",
+      "en": "Try standing two steps to the left",
+      "fa": "دو گام آن سوتر بایست و دوباره ببین"
+    },
+    {
+      "id": 472,
+      "origin": "original",
+      "en": "Trust the soft click when things align",
+      "fa": "به حس آرام زمانی که همه چیز جور می شود اعتماد کن"
+    },
+    {
+      "id": 473,
+      "origin": "original",
+      "en": "A quiet departure speaks loudly enough",
+      "fa": "رفتن خاموش خود گویاست"
+    },
+    {
+      "id": 474,
+      "origin": "original",
+      "en": "Guard your mornings; they color the rest",
+      "fa": "از صبح هایت پاسداری کن که رنگ همه روز را می سازند"
+    },
+    {
+      "id": 475,
+      "origin": "original",
+      "en": "Let go of proving you were right",
+      "fa": "دست از اثبات حقانیت خود بردار"
+    },
+    {
+      "id": 476,
+      "origin": "original",
+      "en": "The night cat watches; step boldly",
+      "fa": "گربه شب نظاره گر است بی هراس گام بردار"
+    },
+    {
+      "id": 477,
+      "origin": "original",
+      "en": "Accept that half a plan is enough to start",
+      "fa": "بپذیر نیمی از نقشه برای آغاز کافی است"
+    },
+    {
+      "id": 478,
+      "origin": "original",
+      "en": "What returns after winter has deeper roots",
+      "fa": "آنچه پس از زمستان باز می گردد ریشه ژرف تری دارد"
+    },
+    {
+      "id": 479,
+      "origin": "original",
+      "en": "Turn envy into a compass toward what you want",
+      "fa": "حسرت را به قطب نمایی به سوی خواسته ات تبدیل کن"
+    },
+    {
+      "id": 480,
+      "origin": "original",
+      "en": "Do not borrow trouble from next month",
+      "fa": "دردسر ماه آینده را امروز به دوش نکش"
+    },
+    {
+      "id": 481,
+      "origin": "original",
+      "en": "Meet the moment with bare hands and open eyes",
+      "fa": "با دستان ساده و چشمان باز به استقبال لحظه برو"
+    },
+    {
+      "id": 482,
+      "origin": "original",
+      "en": "The moon never apologizes for waning",
+      "fa": "ماه هرگز برای کم شدنش پوزش نمی خواهد"
+    },
+    {
+      "id": 483,
+      "origin": "original",
+      "en": "Something luminous waits behind the hesitation",
+      "fa": "چیزی درخشان پشت این درنگ انتظار می کشد"
+    },
+    {
+      "id": 484,
+      "origin": "original",
+      "en": "Walk until your thoughts stop echoing",
+      "fa": "آن قدر قدم بزن تا افکارت آرام بگیرند"
+    },
+    {
+      "id": 485,
+      "origin": "original",
+      "en": "Choose the promise that keeps you proud",
+      "fa": "عهدی را برگزین که سربلندت می کند"
+    },
+    {
+      "id": 486,
+      "origin": "original",
+      "en": "The spark you guard will guide others too",
+      "fa": "جرقه ای که نگه می داری راه دیگران را هم روشن می کند"
+    },
+    {
+      "id": 487,
+      "origin": "original",
+      "en": "Release the script and listen to the room",
+      "fa": "فیلمنامه را رها کن و به صدای واقعی لحظه گوش ده"
+    },
+    {
+      "id": 488,
+      "origin": "original",
+      "en": "Even shadows require light to exist",
+      "fa": "حتی سایه برای بودن نیازمند نور است"
+    },
+    {
+      "id": 489,
+      "origin": "original",
+      "en": "Answer gently; power does not need volume",
+      "fa": "آرام پاسخ بده قدرت نیازی به فریاد ندارد"
+    },
+    {
+      "id": 490,
+      "origin": "original",
+      "en": "Close the tab inside your mind",
+      "fa": "صفحه اضافی ذهن خود را ببند"
+    },
+    {
+      "id": 491,
+      "origin": "original",
+      "en": "Your next chapter begins with a single curiosity",
+      "fa": "فصل بعدی تو با یک کنجکاوی ساده آغاز می شود"
+    },
+    {
+      "id": 492,
+      "origin": "original",
+      "en": "Believe the quiet joy that visits unannounced",
+      "fa": "به شادی آرامی که سرزده می آید باور داشته باش"
+    }
+  ]
+}

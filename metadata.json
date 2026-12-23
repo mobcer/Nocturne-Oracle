@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne Oracle",
+  "description": "A mysterious dark-purple bilingual (Farsi & English) oracle game with an animated black cat, shakeable smoking gelatinous orb, spotlight answer reveals, and Duet-inspired electronic audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
